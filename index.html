@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Мозг человека и Искусственный интеллект — сравнение биологических нейронов и нейросетей">
+  <title>Мозг и ИИ — Нейроны vs Нейросети</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="header">
+    <nav class="nav container">
+      <a href="#hero" class="logo">
+        <span class="logo-icon">◉</span>
+        Нейро<span class="logo-accent">Связь</span>
+      </a>
+      <button class="burger" id="burger" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-list" id="navList">
+        <li><a href="#brain" class="nav-link">Мозг</a></li>
+        <li><a href="#ai" class="nav-link">ИИ</a></li>
+        <li><a href="#compare" class="nav-link">Сравнение</a></li>
+        <li><a href="#timeline" class="nav-link">Хронология</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Главный экран -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <canvas id="neuronCanvas"></canvas>
+      </div>
+      <div class="container hero-content">
+        <p class="hero-tag">Нейронаука × Искусственный интеллект</p>
+        <h1 class="hero-title">Мозг человека<br>и <span class="gradient-text">Искусственный интеллект</span></h1>
+        <p class="hero-subtitle">
+          86 миллиардов биологических нейронов создали то, что мы называем сознанием.
+          Инженеры научились строить сети из миллиардов искусственных «нейронов».
+          Узнай, что их объединяет — и что до сих пор отличает.
+        </p>
+        <div class="hero-buttons">
+          <a href="#brain" class="btn btn-primary">Изучить мозг</a>
+          <a href="#compare" class="btn btn-ghost">Перейти к сравнению</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number" data-count="86">0</span>
+            <span class="stat-label">млрд нейронов<br>в мозге</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-count="150">0</span>
+            <span class="stat-label">триллионов<br>связей</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-count="20">0</span>
+            <span class="stat-label">Вт энергии<br>мозга</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Мозг человека -->
+    <section class="section" id="brain">
+      <div class="container">
+        <p class="section-tag reveal">01 — Биология</p>
+        <h2 class="section-title reveal">Мозг человека</h2>
+        <p class="section-desc reveal">
+          Самый сложный известный объекту Вселенной. Всего 2% массы тела
+          потребляют около 20% энергии — и производят мысли, чувства и решения.
+        </p>
+
+        <div class="cards-grid">
+          <article class="card reveal">
+            <div class="card-icon">🧠</div>
+            <h3>Нейроны</h3>
+            <p>
+              Около 86 миллиардов нервных клеток. Каждый нейрон может
+              соединяться с тысячами других, образуя сеть уникальной сложности.
+            </p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon">⚡</div>
+            <h3>Синапсы</h3>
+            <p>
+              Места связи между нейронами. Передают сигнал химически —
+              через нейромедиаторы. Их сила меняется: это и есть память.
+            </p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon">🔌</div>
+            <h3>Импульсы</h3>
+            <p>
+              Электрический сигнал движется по аксону со скоростью
+              до 120 м/с. Мозг обрабатывает информацию параллельно, а не по шагам.
+            </p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon">🌱</div>
+            <h3>Нейропластичность</h3>
+            <p>
+              Мозг физически меняет структуру от опыта. То, что мы повторяем,
+              укрепляется — на этом работают обучение и тренировки.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Искусственный интеллект -->
+    <section class="section section-alt" id="ai">
+      <div class="container">
+        <p class="section-tag reveal">02 — Технологии</p>
+        <h2 class="section-title reveal">Искусственный интеллект</h2>
+        <p class="section-desc reveal">
+          Искусственные нейросети вдохновлены биологией, но устроены иначе.
+          Это математические функции, которые подстраивают свои параметры под данные.
+        </p>
+
+        <div class="cards-grid">
+          <article class="card reveal">
+            <div class="card-icon">🔢</div>
+            <h3>Искусственный нейрон</h3>
+            <p>
+              Математическая операция: складывает входные сигналы с весами,
+              применяет функцию активации. Никакой биологии — только числа.
+            </p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon">📊</div>
+            <h3>Слои и веса</h3>
+            <p>
+              Нейроны собираются в слои. «Обучение» — это подбор миллиардов весов,
+              чтобы ошибка предсказания стремилась к нулю.
+            </p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon">🎯</div>
+            <h3>Обучение</h3>
+            <p>
+              Метод обратного распространения ошибки: сеть сравнивает результат
+              с ответом и корректирует веса. Миллионы итераций.
+            </p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon">🤖</div>
+            <h3>Большие модели</h3>
+            <p>
+              Современные языковые модели — сотни миллиардов параметров.
+              Они предсказывают следующий элемент текста, и этого достаточно для диалога.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Сравнение -->
+    <section class="section" id="compare">
+      <div class="container">
+        <p class="section-tag reveal">03 — Контраст</p>
+        <h2 class="section-title reveal">Нейрон против нейросети</h2>
+        <p class="section-desc reveal">
+          Биология и инженерия пришли к похожей идее — связанные простейшие элементы —
+          совершенно разными путями.
+        </p>
+
+        <div class="compare reveal">
+          <div class="compare-col compare-brain">
+            <h3>🧠 Мозг</h3>
+            <ul>
+              <li><strong>Энергия:</strong> ~20 Вт — как лампочка</li>
+              <li><strong>Скорость:</strong> до 120 м/с, но не «такты»</li>
+              <li><strong>Обучение:</strong> одно событие может изменить связь навсегда</li>
+              <li><strong>Память:</strong> не адресная, а реконструктивная</li>
+              <li><strong>Понимание:</strong> смысл, контекст, сознание</li>
+              <li><strong>Отказ:</strong> degrade плавно, отказоустойчив</li>
+            </ul>
+          </div>
+          <div class="compare-col compare-ai">
+            <h3>🤖 Нейросеть</h3>
+            <ul>
+              <li><strong>Энергия:</strong> мегаватты — как небольшой город</li>
+              <li><strong>Скорость:</strong> ограничена скоростью процессора</li>
+              <li><strong>Обучение:</strong> требует огромного набора данных</li>
+              <li><strong>Память:</strong> веса — точные числа в файле</li>
+              <li><strong>Понимание:</strong> статистика совпадений в тексте</li>
+              <li><strong>Отказ:</strong> галлюцинации и уверенные ошибки</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Интерактивный нейрон -->
+        <div class="neuron-demo reveal">
+          <h3>Попробуй сам</h3>
+          <p>Нажимай на узлы — как нейрон «зажигается» и передаёт импульс дальше.</p>
+          <canvas id="neuronDemo" width="800" height="320"></canvas>
+          <p class="neuron-hint" id="neuronHint">Нажми на левый узел, чтобы запустить импульс</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Хронология -->
+    <section class="section section-alt" id="timeline">
+      <div class="container">
+        <p class="section-tag reveal">04 — Время</p>
+        <h2 class="section-title reveal">Как всё начиналось</h2>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <span class="timeline-year">1943</span>
+            <div class="timeline-body">
+              <h3>Первый искусственный нейрон</h3>
+              <p>Уоррен Мак-Каллок и Уолтер Питтс описывают математическую модель нейрона.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <span class="timeline-year">1958</span>
+            <div class="timeline-body">
+              <h3>Перцептрон</h3>
+              <p>Фрэнк Розблат строит устройство, которое учится распознавать образы.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <span class="timeline-year">1986</span>
+            <div class="timeline-body">
+              <h3>Обратное распространение ошибки</h3>
+              <p>Румельхарт, Уильямс и Хинтон популяризируют метод обучения многослойных сетей.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <span class="timeline-year">2012</span>
+            <div class="timeline-body">
+              <h3>Прорыв в распознавании изображений</h3>
+              <p>Сеть AlexNet выигрывает конкурс ImageNet, начав эру глубокого обучения.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <span class="timeline-year">2017</span>
+            <div class="timeline-body">
+              <h3>Архитектура Transformer</h3>
+              <p>Статья «Attention is All You Need» — основа современных языковых моделей.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <span class="timeline-year">2020-е</span>
+            <div class="timeline-body">
+              <h3>Эра больших моделей</h3>
+              <p>Модели с сотнями миллиардов параметров начинают вести диалог и писать код.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>НейроСвязь — проект о мозге человека и искусственном интеллекте</p>
+      <p class="footer-sub">Учебный сайт · 2026</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
