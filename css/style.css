@@ -85,19 +85,40 @@ a {
 
 .nav-list {
   display: flex;
-  gap: 32px;
+  gap: 6px;
   list-style: none;
+  padding: 5px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border);
+  border-radius: 100px;
 }
 
 .nav-link {
-  font-size: 0.95rem;
+  display: block;
+  font-size: 0.88rem;
   color: var(--text-dim);
-  font-weight: 500;
-  transition: color 0.2s;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 100px;
+  white-space: nowrap;
+  transition: color 0.25s, background 0.25s, box-shadow 0.25s;
 }
 
 .nav-link:hover {
   color: var(--text);
+  background: rgba(139, 92, 246, 0.12);
+}
+
+/* Активная вкладка — подсвечивается при прокрутке */
+.nav-link.active {
+  color: #fff;
+  background: linear-gradient(120deg, var(--accent), #6d28d9);
+  box-shadow: 0 4px 16px var(--glow);
+}
+
+.nav-link.active:hover {
+  color: #fff;
+  background: linear-gradient(120deg, var(--accent), #6d28d9);
 }
 
 /* Бургер-меню */
@@ -319,6 +340,41 @@ a {
   margin-bottom: 16px;
 }
 
+/* SVG-иконки */
+.icon {
+  width: 36px;
+  height: 36px;
+  color: var(--accent-2);
+  display: block;
+}
+
+.card:hover .icon {
+  color: var(--accent);
+}
+
+.icon-inline {
+  width: 1.1em;
+  height: 1.1em;
+  vertical-align: -0.15em;
+  margin-right: 6px;
+}
+
+.compare-brain .icon-inline {
+  color: var(--accent);
+}
+
+.compare-ai .icon-inline {
+  color: var(--accent-2);
+}
+
+.learning-compare-col:first-child .icon-inline {
+  color: var(--accent);
+}
+
+.learning-compare-col:last-child .icon-inline {
+  color: var(--accent-2);
+}
+
 .card h3 {
   font-size: 1.2rem;
   font-weight: 700;
@@ -490,6 +546,122 @@ a {
 .timeline-body p {
   color: var(--text-dim);
   font-size: 0.95rem;
+}
+
+/* ===== Как human brain учится ===== */
+.learning-block {
+  display: flex;
+  gap: 28px;
+  margin-bottom: 48px;
+  padding: 36px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: border-color 0.25s, transform 0.25s;
+}
+
+.learning-block:hover {
+  border-color: var(--accent);
+  transform: translateX(6px);
+}
+
+.learning-icon {
+  font-size: 2.5rem;
+  flex-shrink: 0;
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(139, 92, 246, 0.1);
+  border-radius: 16px;
+}
+
+.learning-content {
+  flex: 1;
+}
+
+.learning-content h3 {
+  font-size: 1.3rem;
+  margin-bottom: 14px;
+  color: var(--text);
+}
+
+.learning-content > p {
+  color: var(--text-dim);
+  margin-bottom: 20px;
+  line-height: 1.7;
+}
+
+.learning-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.learning-list li {
+  font-size: 0.95rem;
+  color: var(--text-dim);
+  padding-left: 24px;
+  position: relative;
+  line-height: 1.6;
+}
+
+.learning-list li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--accent-2);
+  font-weight: 700;
+}
+
+.learning-list li strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* Сравнение с ИИ в конце раздела */
+.learning-compare {
+  margin-top: 64px;
+  padding: 40px;
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.08), rgba(34, 211, 238, 0.06));
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.learning-compare h3 {
+  font-size: 1.4rem;
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.learning-compare-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.learning-compare-col {
+  padding: 24px;
+  background: rgba(10, 10, 18, 0.4);
+  border-radius: 12px;
+  border-left: 3px solid var(--accent);
+}
+
+.learning-compare-col:last-child {
+  border-left-color: var(--accent-2);
+}
+
+.learning-compare-col h4 {
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+}
+
+.learning-compare-col p {
+  font-size: 0.95rem;
+  color: var(--text-dim);
+  line-height: 1.6;
 }
 
 /* ===== Как работают современные ИИ ===== */
@@ -696,6 +868,133 @@ a {
   font-size: 1.05rem;
 }
 
+/* ===== Удивительные факты ===== */
+.facts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.fact-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px 26px;
+  transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+}
+
+.fact-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent);
+  box-shadow: 0 16px 48px rgba(139, 92, 246, 0.15);
+}
+
+.fact-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 4px 12px;
+  border-radius: 100px;
+  margin-bottom: 16px;
+}
+
+.fact-tag-brain {
+  color: var(--accent);
+  background: rgba(139, 92, 246, 0.12);
+  border: 1px solid rgba(139, 92, 246, 0.3);
+}
+
+.fact-tag-ai {
+  color: var(--accent-2);
+  background: rgba(34, 211, 238, 0.1);
+  border: 1px solid rgba(34, 211, 238, 0.3);
+}
+
+.fact-card h3 {
+  font-size: 1.15rem;
+  margin-bottom: 10px;
+}
+
+.fact-card p {
+  font-size: 0.95rem;
+  color: var(--text-dim);
+}
+
+/* ===== ИИ вокруг нас ===== */
+.life-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.life-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 32px 28px;
+  transition: transform 0.25s, border-color 0.25s;
+}
+
+.life-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent-2);
+}
+
+.life-icon {
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(34, 211, 238, 0.08);
+  border: 1px solid rgba(34, 211, 238, 0.2);
+  border-radius: 14px;
+  margin-bottom: 20px;
+}
+
+.life-icon .icon {
+  width: 28px;
+  height: 28px;
+}
+
+.life-card h3 {
+  font-size: 1.15rem;
+  margin-bottom: 10px;
+}
+
+.life-card p {
+  font-size: 0.95rem;
+  color: var(--text-dim);
+}
+
+/* ===== Картинки в разделах ===== */
+.site-figure {
+  margin-top: 56px;
+  text-align: center;
+}
+
+.site-figure img {
+  max-width: 100%;
+  width: 640px;
+  height: auto;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: #fff;
+  padding: 12px;
+}
+
+.site-figure figcaption {
+  margin-top: 14px;
+  font-size: 0.85rem;
+  color: var(--text-dim);
+  max-width: 640px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.5;
+}
+
 /* ===== Футер ===== */
 .footer {
   border-top: 1px solid var(--border);
@@ -741,6 +1040,26 @@ a {
     grid-template-columns: 1fr;
   }
 
+  .learning-block {
+    flex-direction: column;
+    gap: 20px;
+    padding: 24px;
+  }
+
+  .learning-icon {
+    width: 52px;
+    height: 52px;
+    font-size: 2rem;
+  }
+
+  .learning-compare-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .learning-compare {
+    padding: 28px 20px;
+  }
+
   .pipeline {
     flex-direction: column;
   }
@@ -763,25 +1082,34 @@ a {
   .nav-list {
     position: fixed;
     top: 68px;
-    left: 0;
-    right: 0;
+    left: 12px;
+    right: 12px;
     flex-direction: column;
-    gap: 0;
+    gap: 6px;
     background: var(--bg-alt);
-    border-bottom: 1px solid var(--border);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 10px;
     max-height: 0;
     overflow: hidden;
-    transition: max-height 0.35s ease;
+    opacity: 0;
+    transform: translateY(-8px);
+    transition: max-height 0.35s ease, opacity 0.3s ease, transform 0.3s ease;
+    pointer-events: none;
   }
 
   .nav-list.open {
-    max-height: 320px;
+    max-height: 520px;
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
   }
 
   .nav-list li a {
     display: block;
-    padding: 18px 24px;
-    border-top: 1px solid var(--border);
+    padding: 12px 18px;
+    border-radius: 12px;
+    white-space: normal;
   }
 
   .section {

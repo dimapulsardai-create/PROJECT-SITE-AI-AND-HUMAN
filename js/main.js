@@ -14,6 +14,28 @@ navList.querySelectorAll('a').forEach((link) => {
   });
 });
 
+// ===== Подсветка активной вкладки при прокрутке =====
+const navLinks = navList.querySelectorAll('.nav-link');
+const sections = [...navLinks]
+  .map((link) => document.querySelector(link.getAttribute('href')))
+  .filter(Boolean);
+
+const sectionObserver = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      navLinks.forEach((link) => {
+        const isActive = link.getAttribute('href') === '#' + entry.target.id;
+        link.classList.toggle('active', isActive);
+      });
+    });
+  },
+  // срабатывает, когда секция занимает центральную часть экрана
+  { rootMargin: '-45% 0px -50% 0px' }
+);
+
+sections.forEach((section) => sectionObserver.observe(section));
+
 // ===== Анимация появления блоков при скролле =====
 const revealObserver = new IntersectionObserver(
   (entries) => {
