@@ -1,4 +1,4 @@
-# НейроСвязь — Мозг человека и Искусственный интеллект
+# НейроСвязь — Brain человека и Искусственный интеллект
 
 Статический сайт на HTML, CSS и JavaScript. Тёмная тема, адаптивная вёрстка,
 интерактивная демонстрация нейросети на canvas.
@@ -27,7 +27,7 @@
 ```bash
 git init
 git add .
-git commit -m "Первый коммит: сайт Мозг и ИИ"
+git commit -m "Первый коммит: сайт Brain и ИИ"
 git branch -M main
 git remote add origin https://github.com/ВАШ_ЛОГИН/brain-and-ai.git
 git push -u origin main
