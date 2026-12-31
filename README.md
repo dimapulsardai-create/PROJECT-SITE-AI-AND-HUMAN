@@ -9,6 +9,7 @@
 ├── index.html      # разметка сайта
 ├── css/style.css   # стили (тёмная тема, адаптив)
 ├── js/main.js      # анимации, меню, интерактив
+├── img/            # иллюстрации (Wikimedia Commons)
 └── README.md
 ```
 

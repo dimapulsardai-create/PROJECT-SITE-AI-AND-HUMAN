@@ -22,7 +22,8 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 80px;
+  /* отступ под двухрядную шапку */
+  scroll-padding-top: 140px;
 }
 
 body {
@@ -62,7 +63,10 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 68px;
+  gap: 16px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  min-height: 68px;
 }
 
 .logo {
@@ -85,12 +89,15 @@ a {
 
 .nav-list {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
   gap: 6px;
   list-style: none;
   padding: 5px;
+  max-width: 800px;
   background: rgba(255, 255, 255, 0.04);
   border: 1px solid var(--border);
-  border-radius: 100px;
+  border-radius: 22px;
 }
 
 .nav-link {
@@ -98,7 +105,7 @@ a {
   font-size: 0.88rem;
   color: var(--text-dim);
   font-weight: 600;
-  padding: 8px 16px;
+  padding: 8px 14px;
   border-radius: 100px;
   white-space: nowrap;
   transition: color 0.25s, background 0.25s, box-shadow 0.25s;
@@ -727,6 +734,10 @@ a {
   margin-bottom: 80px;
 }
 
+.explain-visual {
+  min-width: 0;
+}
+
 .explain-text h3 {
   font-size: 1.5rem;
   margin-bottom: 20px;
@@ -797,6 +808,7 @@ a {
 /* Подзаголовки внутри секции */
 .subheading {
   font-size: 1.5rem;
+  margin-top: 72px;
   margin-bottom: 32px;
 }
 
@@ -995,6 +1007,172 @@ a {
   line-height: 1.5;
 }
 
+/* ===== Энциклопедические блоки ===== */
+.ency-def {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent-2);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 28px 32px;
+  margin-bottom: 24px;
+}
+
+.ency-def-term {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.ency-def-text {
+  font-size: 0.97rem;
+  color: var(--text-dim);
+  line-height: 1.7;
+}
+
+.ency-note {
+  padding: 28px 32px;
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.12), rgba(34, 211, 238, 0.06));
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.ency-note h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.ency-note p {
+  font-size: 0.97rem;
+  color: var(--text-dim);
+  line-height: 1.7;
+}
+
+.ency-story {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 32px 36px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.ency-story p {
+  font-size: 0.97rem;
+  color: var(--text-dim);
+  line-height: 1.75;
+}
+
+.ency-story strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.ency-story em {
+  color: var(--accent-2);
+  font-style: italic;
+}
+
+.ency-types {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.ency-type {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 30px 28px;
+  transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+}
+
+.ency-type:last-child {
+  border-top-color: var(--accent-2);
+}
+
+.ency-type:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 48px rgba(139, 92, 246, 0.12);
+}
+
+.ency-type-label {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  background: rgba(139, 92, 246, 0.12);
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  border-radius: 100px;
+  padding: 4px 12px;
+  margin-bottom: 14px;
+}
+
+.ency-type-label-future {
+  color: var(--accent-2);
+  background: rgba(34, 211, 238, 0.1);
+  border-color: rgba(34, 211, 238, 0.3);
+}
+
+.ency-type h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.ency-type p {
+  font-size: 0.95rem;
+  color: var(--text-dim);
+  line-height: 1.65;
+}
+
+.ency-facts {
+  margin-top: 56px;
+  padding: 32px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.ency-facts h3 {
+  font-size: 1.25rem;
+  margin-bottom: 22px;
+}
+
+.ency-facts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.ency-fact {
+  padding: 18px 20px;
+  background: rgba(10, 10, 18, 0.45);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.ency-fact-num {
+  display: block;
+  font-size: 1.6rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 6px;
+  background: linear-gradient(120deg, var(--accent), var(--accent-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.ency-fact-text {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--text-dim);
+  line-height: 1.5;
+}
+
 /* ===== Футер ===== */
 .footer {
   border-top: 1px solid var(--border);
@@ -1072,9 +1250,22 @@ a {
   .neuron-demo {
     padding: 24px 16px;
   }
+
+  .ency-types {
+    grid-template-columns: 1fr;
+  }
+
+  .ency-story {
+    padding: 26px 22px;
+  }
 }
 
-@media (max-width: 720px) {
+/* Компактное меню-бургер: чтобы 11 пунктов не растягивали шапку на планшетах */
+@media (max-width: 1024px) {
+  html {
+    scroll-padding-top: 84px;
+  }
+
   .burger {
     display: flex;
   }
@@ -1085,7 +1276,10 @@ a {
     left: 12px;
     right: 12px;
     flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
     gap: 6px;
+    max-width: none;
     background: var(--bg-alt);
     border: 1px solid var(--border);
     border-radius: var(--radius);
@@ -1099,7 +1293,8 @@ a {
   }
 
   .nav-list.open {
-    max-height: 520px;
+    max-height: min(640px, calc(100vh - 92px));
+    overflow-y: auto;
     opacity: 1;
     transform: translateY(0);
     pointer-events: auto;
@@ -1111,7 +1306,9 @@ a {
     border-radius: 12px;
     white-space: normal;
   }
+}
 
+@media (max-width: 720px) {
   .section {
     padding: 72px 0;
   }
@@ -1131,6 +1328,30 @@ a {
   .hero-buttons .btn {
     flex: 1 1 100%;
     text-align: center;
+  }
+
+  .ency-def,
+  .ency-note,
+  .ency-facts {
+    padding: 22px 20px;
+  }
+
+  .ency-def-term {
+    font-size: 1.05rem;
+  }
+
+  .ency-story {
+    padding: 22px 20px;
+  }
+
+  .ency-facts-grid {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 14px;
+  }
+
+  .subheading {
+    font-size: 1.35rem;
+    margin-top: 56px;
   }
 }
 
