@@ -1173,6 +1173,339 @@ a {
   line-height: 1.5;
 }
 
+/* ===== Brain: карта, клетки, нейромедиаторы ===== */
+.brain-lead {
+  margin-top: -18px;
+  margin-bottom: 28px;
+  max-width: 780px;
+  font-size: 0.97rem;
+  color: var(--text-dim);
+  line-height: 1.65;
+}
+
+/* Карта отделов */
+.brain-regions {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.brain-region {
+  display: flex;
+  flex-direction: column;
+  padding: 20px 18px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  transition: border-color 0.25s, transform 0.25s, background 0.25s;
+}
+
+.brain-region:hover {
+  border-color: var(--accent-2);
+  background: rgba(34, 211, 238, 0.035);
+  transform: translateY(-3px);
+}
+
+.brain-region-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  min-width: 40px;
+  height: 30px;
+  padding: 0 9px;
+  margin-bottom: 12px;
+  border-radius: 9px;
+  background: rgba(34, 211, 238, 0.1);
+  border: 1px solid rgba(34, 211, 238, 0.25);
+  color: var(--accent-2);
+  font-size: 0.64rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.brain-region h4 {
+  margin-bottom: 6px;
+  font-size: 1rem;
+  line-height: 1.32;
+}
+
+.brain-region p {
+  font-size: 0.83rem;
+  color: var(--text-dim);
+  line-height: 1.58;
+}
+
+.brain-region-role {
+  display: block;
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text);
+  opacity: 0.8;
+  line-height: 1.45;
+}
+
+/* Текстовые блоки и фото */
+.brain-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.brain-figure {
+  margin: 0;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.brain-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.brain-figure-32 img {
+  aspect-ratio: 3 / 2;
+}
+
+.brain-figure:hover img {
+  transform: scale(1.03);
+}
+
+.brain-figure figcaption {
+  padding: 14px 18px 16px;
+  border-top: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.015);
+  font-size: 0.8rem;
+  color: var(--text-dim);
+  line-height: 1.55;
+}
+
+.brain-copy h4 {
+  margin-bottom: 12px;
+  font-size: 1.18rem;
+  line-height: 1.3;
+}
+
+.brain-copy p {
+  margin-bottom: 13px;
+  font-size: 0.93rem;
+  color: var(--text-dim);
+  line-height: 1.7;
+}
+
+.brain-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.brain-copy .brain-copy-lead {
+  color: var(--text);
+  font-size: 0.97rem;
+}
+
+.brain-copy .ai-models {
+  margin-top: 18px;
+  margin-bottom: 0;
+}
+
+/* Числа Brain */
+.brain-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.brain-stat {
+  padding: 20px 18px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent-2);
+  border-radius: 14px;
+  transition: transform 0.25s, border-color 0.25s;
+}
+
+.brain-stat:nth-child(even) {
+  border-top-color: var(--accent);
+}
+
+.brain-stat:hover {
+  transform: translateY(-4px);
+}
+
+.brain-stat-num {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 1.62rem;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  color: var(--text);
+}
+
+.brain-stat-label {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-dim);
+  line-height: 1.5;
+}
+
+/* Нейромедиаторы */
+.brain-subtitle {
+  margin: 34px 0 0;
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.brain-nt {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.brain-nt-card {
+  display: flex;
+  flex-direction: column;
+  padding: 20px 18px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+}
+
+.brain-nt-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+  box-shadow: 0 14px 38px rgba(139, 92, 246, 0.12);
+}
+
+.brain-nt-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  min-width: 40px;
+  height: 30px;
+  padding: 0 9px;
+  margin-bottom: 12px;
+  border-radius: 9px;
+  background: rgba(139, 92, 246, 0.13);
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  color: var(--accent-2);
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+}
+
+.brain-nt-card h4 {
+  margin-bottom: 3px;
+  font-size: 1rem;
+  line-height: 1.3;
+}
+
+.brain-nt-role {
+  margin-bottom: 10px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+  line-height: 1.4;
+}
+
+.brain-nt-card p:last-child {
+  font-size: 0.83rem;
+  color: var(--text-dim);
+  line-height: 1.58;
+}
+
+/* Мифы о Brain */
+.brain-myths {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.brain-myth {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px 22px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 14px 14px 0;
+  transition: border-color 0.25s, transform 0.25s;
+}
+
+.brain-myth:hover {
+  border-left-color: var(--accent-2);
+  transform: translateY(-3px);
+}
+
+.brain-myth-claim {
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--text);
+}
+
+.brain-myth-fact {
+  font-size: 0.86rem;
+  color: var(--text-dim);
+  line-height: 1.62;
+}
+
+.brain-myth-claim span,
+.brain-myth-fact span {
+  display: inline-block;
+  margin-right: 6px;
+  padding: 2px 8px;
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  border-radius: 100px;
+  vertical-align: middle;
+}
+
+.brain-myth-claim span {
+  color: #fff;
+  background: rgba(139, 92, 246, 0.28);
+  border: 1px solid rgba(139, 92, 246, 0.5);
+}
+
+.brain-myth-fact span {
+  color: var(--accent-2);
+  background: rgba(34, 211, 238, 0.1);
+  border: 1px solid rgba(34, 211, 238, 0.28);
+}
+
+.brain-closing {
+  margin-top: 48px;
+}
+
+.brain-credit {
+  margin-top: 28px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+  font-size: 0.78rem;
+  color: var(--text-dim);
+  opacity: 0.85;
+  line-height: 1.65;
+}
+
 /* ===== Кто создаёт ИИ ===== */
 .ai-figure {
   margin: 0 0 24px;
@@ -2386,6 +2719,15 @@ a {
     grid-template-columns: 1fr;
   }
 
+  .brain-split {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .brain-myths {
+    grid-template-columns: 1fr;
+  }
+
   .infra-split {
     grid-template-columns: 1fr;
     gap: 24px;
@@ -2492,6 +2834,18 @@ a {
     grid-template-columns: repeat(3, 1fr);
   }
 
+  .brain-regions {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .brain-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .brain-nt {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
   .infra-components {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -2559,6 +2913,26 @@ a {
     margin-top: -12px;
     margin-bottom: 22px;
     font-size: 0.92rem;
+  }
+
+  .brain-lead {
+    margin-top: -12px;
+    margin-bottom: 22px;
+    font-size: 0.92rem;
+  }
+
+  .brain-region,
+  .brain-nt-card,
+  .brain-stat {
+    padding: 18px 16px;
+  }
+
+  .brain-myth {
+    padding: 18px 18px;
+  }
+
+  .brain-subtitle {
+    margin-top: 28px;
   }
 
   .ai-family {
@@ -2669,6 +3043,16 @@ a {
 }
 
 @media (max-width: 480px) {
+  .brain-regions,
+  .brain-stats,
+  .brain-nt {
+    grid-template-columns: 1fr;
+  }
+
+  .brain-stat-num {
+    font-size: 1.45rem;
+  }
+
   .infra-stats {
     grid-template-columns: 1fr;
   }
