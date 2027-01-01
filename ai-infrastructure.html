@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Инфраструктура ИИ: дата-центры, GPU и TPU, серверы, стойки, сеть, охлаждение и энергия, а также мегапроекты 2026 года — физическая основа нейросетей.">
+  <title>Инфраструктура ИИ — НейроСвязь</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="ai-infrastructure">
+
+  <header class="header" id="siteHeader"></header>
+
+  <main id="content">
+<section class="section section-alt" id="ai-infrastructure">
+      <div class="container">
+        <p class="section-tag reveal">13 — Инфраструктура</p>
+        <h1 class="section-title reveal">Инфраструктура ИИ</h1>
+        <p class="section-desc reveal">
+          Дата-центры, серверы, ускорители и охлаждение — физическая основа, на которой работают
+          нейросети. Разбираемся, как устроен путь от кремниевого кристалла до ответа модели
+          и почему электроэнергия стала главным ограничителем ИИ.
+        </p>
+
+        <div class="ency-def reveal">
+          <p class="ency-def-term">Инфраструктура ИИ (AI infrastructure)</p>
+          <p class="ency-def-text">
+            Это всё «железо» и здания, без которых модель не запустить: чипы-ускорители,
+            серверы, серверные стойки, машинные залы, системы охлаждения и электроснабжения,
+            сети передачи данных. В отличие от программы, инфраструктуру нельзя скачать —
+            её строят годами, и стоит она десятки миллиардов долларов. Модель обучают один раз
+            (пусть и месяцами), а затем она отвечает миллионам пользователей на тех же самых
+            ускорителях. Чем больше модель и чем больше запросов, тем больше нужно энергии,
+            чипов и площадей — и тем важнее, насколько эффективно всё это работает вместе.
+          </p>
+        </div>
+
+        <figure class="infra-hero reveal">
+          <img src="img/infra/data-center-racks.jpg" alt="Ряды синих серверных стоек в машинном зале дата-центра BalticServers" loading="lazy">
+          <figcaption>
+            Машинный зал дата-центра BalticServers (Латвия): ряды стоек с серверами, подсвеченные
+            синим. В ИИ-кампусах таких стоек — тысячи, и каждая потребляет в разы больше энергии,
+            чем обычная офисная стойка. Фото: Wikimedia Commons, BalticServers.com, CC BY-SA 3.0
+          </figcaption>
+        </figure>
+
+        <h2 class="subheading reveal" id="put-ot-kristalla-do-otveta-modeli">Путь от кристалла до ответа модели</h2>
+        <p class="ai-subhead-desc reveal">
+          Шесть шагов, которые проходит вычисление: от кремниевой пластины на фабрике
+          до готового ответа в чате у пользователя.
+        </p>
+
+        <div class="infra-flow">
+          <article class="infra-step reveal" data-step="1">
+            <span class="infra-step-label">01 · Кристалл</span>
+            <h4>Кремниевый чип</h4>
+            <p>
+              На заводах вроде TSMC из кремниевых пластин по техпроцессам в несколько нанометров
+              выращивают кристаллы ускорителей. На одном чипе — десятки миллиардов транзисторов.
+            </p>
+            <span class="infra-step-tag">Кремний → литография → транзисторы</span>
+          </article>
+
+          <article class="infra-step reveal" data-step="2">
+            <span class="infra-step-label">02 · Ускоритель</span>
+            <h4>GPU и специализированные чипы</h4>
+            <p>
+              К кристаллу добавляют быструю память HBM, соединяют несколько кристаллов в одном
+              корпусе и ставят на плату. Так получается вычислительное сердце ИИ — ускоритель.
+            </p>
+            <span class="infra-step-tag">GPU · TPU · Trainium · ASIC</span>
+          </article>
+
+          <article class="infra-step reveal" data-step="3">
+            <span class="infra-step-label">03 · Сервер</span>
+            <h4>ИИ-сервер</h4>
+            <p>
+              В типичном ИИ-сервере 4–8 ускорителей, два процессора, десятки модулей памяти,
+              быстрые NVMe-накопители и сетевые карты. Всё это делят общее питание и охлаждение.
+            </p>
+            <span class="infra-step-tag">Ускорители + CPU + память + сеть</span>
+          </article>
+
+          <article class="infra-step reveal" data-step="4">
+            <span class="infra-step-label">04 · Стойка</span>
+            <h4>Серверная стойка</h4>
+            <p>
+              Серверы ставят в стойки высотой 42U. Обычная стойка потребляет 5–15 кВт, а современная
+              ИИ-стойка — 40–130 кВт и больше, поэтому её нередко приходится охлаждать жидкостью.
+            </p>
+            <span class="infra-step-tag">Стойка: от 40 до 130+ кВт</span>
+          </article>
+
+          <article class="infra-step reveal" data-step="5">
+            <span class="infra-step-label">05 · Зал и кампус</span>
+            <h4>Машинный зал и дата-центр</h4>
+            <p>
+              Стойки стоят рядами в машинных залах. Электрика, охлаждение, резервные генераторы
+              и охрана превращают зал в дата-центр, а несколько зданий на одной площадке — в кампус.
+            </p>
+            <span class="infra-step-tag">Зал → здание → кампус</span>
+          </article>
+
+          <article class="infra-step reveal" data-step="6">
+            <span class="infra-step-label">06 · Сеть</span>
+            <h4>Сеть и ответ модели</h4>
+            <p>
+              Тысячи ускорителей соединяют оптоволокном и протоколами InfiniBand или Ethernet.
+              Запрос проходит через интернет и балансировщики, а ответ собирается из вычислений
+              на множестве чипов сразу.
+            </p>
+            <span class="infra-step-tag">Интернет → балансировщик → ускорители</span>
+          </article>
+        </div>
+
+        <h2 class="subheading reveal" id="data-tsentry-fabriki-vychisleniy">Дата-центры: фабрики вычислений</h2>
+        <p class="ai-subhead-desc reveal">
+          Дата-центр (ЦОД) — это не просто «серверная», а промышленный объект с собственной
+          энергетикой, охлаждением и сетевой инфраструктурой.
+        </p>
+
+        <div class="infra-split">
+          <figure class="infra-figure infra-figure-32 reveal">
+            <img src="img/infra/data-center-building.jpg" alt="Здание дата-центра Google в Даллесе, штат Орегон, на фоне холмов" loading="lazy">
+            <figcaption>
+              Дата-центр Google в Даллесе (Орегон, США). Рядом — собственная подстанция и линии
+              электропередачи: энергия для ИИ важна не меньше, чем сами серверы.
+              Фото: Wikimedia Commons, Tony Webster, CC BY 2.0
+            </figcaption>
+          </figure>
+          <div class="infra-copy reveal">
+            <h4>Из чего состоит современный ЦОД</h4>
+            <p class="infra-copy-lead">
+              Внутри — машинные залы с рядами стоек, холодные и горячие коридоры, источники
+              бесперебойного питания, батареи, дизель-генераторы, трансформаторные подстанции
+              и сотни километров кабелей.
+            </p>
+            <p>
+              Площадку выбирают по трём причинам: доступ к дешёвой и надёжной электроэнергии,
+              земля под застройку и возможность подключиться к сети без многолетней очереди.
+              Поэтому новые кампусы всё чаще появляются не в Кремниевой долине, а в Техасе,
+              Огайо, Аризоне, Луизиане и Висконсине.
+            </p>
+            <div class="infra-types">
+              <div class="infra-type">
+                <strong>Гиперскейл</strong>
+                <span>Собственные ЦОД Microsoft, Google, Amazon, Meta, Oracle и SpaceXSI: десятки тысяч серверов, сотни мегаватт и целые гигаватты мощности.</span>
+              </div>
+              <div class="infra-type">
+                <strong>Колокейшн</strong>
+                <span>Аренда стоек и мощности у операторов вроде Equinix и Digital Realty — для компаний, которым невыгодно строить ЦОД самим.</span>
+              </div>
+              <div class="infra-type">
+                <strong>Edge</strong>
+                <span>Небольшие площадки ближе к пользователю: меньше задержка, быстрее отклик. Нужны для ассистентов, игр и потокового видео.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="infra-stats reveal">
+          <div class="infra-stat">
+            <span class="infra-stat-num">1,1–1,2</span>
+            <span class="infra-stat-label">PUE лучших гиперскейл-ЦОД: сколько энергии уходит на охлаждение и потери, а не на сами серверы</span>
+          </div>
+          <div class="infra-stat">
+            <span class="infra-stat-num">~2 года</span>
+            <span class="infra-stat-label">типичный срок строительства крупного ИИ-кампуса с нуля — если энергия уже подведена</span>
+          </div>
+          <div class="infra-stat">
+            <span class="infra-stat-num">$38 млрд</span>
+            <span class="infra-stat-label">ориентировочная стоимость 1 ГВт ИТ-мощности вместе с площадкой, зданиями и энергетикой (оценка Epoch AI)</span>
+          </div>
+          <div class="infra-stat">
+            <span class="infra-stat-num">1,25 ГВт</span>
+            <span class="infra-stat-label">ИТ-мощность крупнейшего действующего кампуса Colossus 2 (SpaceXSI, Мемфис) на декабрь 2026 года</span>
+          </div>
+        </div>
+        <p class="infra-note reveal">
+          PUE (Power Usage Effectiveness) — отношение всей потреблённой дата-центром энергии к энергии,
+          дошедшей до ИТ-оборудования. PUE = 1,0 означал бы полное отсутствие потерь; у среднего ЦОД
+          он заметно выше, у лучших современных — около 1,1–1,2.
+        </p>
+
+        <h2 class="subheading reveal" id="zhelezo-na-chem-schitayut-ii">Железо: на чём считают ИИ</h2>
+        <p class="ai-subhead-desc reveal">
+          Три больших класса машин, которые сегодня двигают нейросети: универсальные GPU-ускорители,
+          специализированные чипы под конкретные операции и суперкомпьютеры.
+        </p>
+
+        <div class="infra-hardware">
+          <article class="infra-hw reveal">
+            <div class="infra-hw-media">
+              <img src="img/infra/gpu-h100.jpg" alt="Четыре модуля NVIDIA H100 с открытыми рёбрами радиаторов на белом фоне" loading="lazy">
+              <span class="infra-hw-badge">GPU</span>
+            </div>
+            <div class="infra-hw-body">
+              <h4>GPU-ускорители</h4>
+              <p class="infra-hw-sub">NVIDIA · AMD</p>
+              <p>
+                Тысячи небольших ядер вместо нескольких мощных: такая архитектура идеально считает
+                матричные операции, на которых держатся нейросети, и при этом остаётся достаточно
+                универсальной для любых моделей. Флагман NVIDIA 2026 года — связка GB300 NVL72
+                на Blackwell Ultra, ей на смену идёт Vera Rubin NVL72 с памятью HBM4 и полностью
+                жидкостным охлаждением. AMD развивает линейку Instinct.
+              </p>
+              <div class="ai-models">
+                <span class="ai-model">H100</span>
+                <span class="ai-model">GB300 NVL72</span>
+                <span class="ai-model">Vera Rubin NVL72</span>
+                <span class="ai-model">AMD Instinct</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="infra-hw reveal">
+            <div class="infra-hw-media">
+              <img src="img/infra/tpu-v4.jpg" alt="Плата тензорного процессора Google TPU v4 с радиатором и подведёнными шлейфами" loading="lazy">
+              <span class="infra-hw-badge">TPU · ASIC</span>
+            </div>
+            <div class="infra-hw-body">
+              <h4>Специализированные чипы</h4>
+              <p class="infra-hw-sub">TPU · Trainium · MTIA</p>
+              <p>
+                ASIC проектируют под одну задачу — тензорные вычисления — и жертвуют универсальностью
+                ради эффективности. Google TPU Ironwood (v7) выдаёт до 4,6 PFLOPS в FP8, несёт 192 ГБ
+                памяти HBM и объединяется в pod из 9216 чипов; в 2026 году анонсированы TPU 8t и 8i.
+                Amazon Trainium3 получил 144 ГБ HBM и UltraServer до 144 чипов, а проект Rainier
+                насчитывает около 500 тысяч чипов под нагрузки Anthropic. Свои чипы делают также
+                Microsoft (MAIA) и Meta (MTIA).
+              </p>
+              <div class="ai-models">
+                <span class="ai-model">Ironwood</span>
+                <span class="ai-model">TPU 8t / 8i</span>
+                <span class="ai-model">Trainium3</span>
+                <span class="ai-model">MAIA</span>
+                <span class="ai-model">MTIA</span>
+                <span class="ai-model">Cerebras</span>
+                <span class="ai-model">Groq</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="infra-hw reveal">
+            <div class="infra-hw-media">
+              <img src="img/infra/supercomputer-frontier.jpg" alt="Стойки суперкомпьютера Frontier в национальной лаборатории Ок-Ридж" loading="lazy">
+              <span class="infra-hw-badge">HPC</span>
+            </div>
+            <div class="infra-hw-body">
+              <h4>Суперкомпьютеры</h4>
+              <p class="infra-hw-sub">Frontier · El Capitan · Aurora</p>
+              <p>
+                Классические суперкомпьютеры собирают из тысяч узлов с ускорителями и соединяют
+                сверхбыстрой сетью. Frontier в Ок-Риджской лаборатории первой в мире преодолела
+                экзафлопсный рубеж. Сегодня научные суперкомпьютеры и ИИ-кластеры сближаются:
+                одни и те же GPU считают и физические симуляции, и нейросети, а граница между
+                HPC и ИИ-инфраструктурой всё сильнее размывается.
+              </p>
+              <div class="ai-models">
+                <span class="ai-model">Frontier</span>
+                <span class="ai-model">El Capitan</span>
+                <span class="ai-model">Aurora</span>
+                <span class="ai-model">JUPITER</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <h4 class="infra-subtitle reveal">Что внутри ускорителя и почему его так сложно сделать</h4>
+        <div class="infra-components">
+          <div class="infra-component reveal">
+            <span class="infra-component-mark">HBM</span>
+            <h4>Память HBM</h4>
+            <p>
+              Высокоскоростная память с очень широкой шиной: кристаллы памяти ставят в стопку
+              и размещают вплотную к процессору. У TPU Ironwood — 192 ГБ HBM, у Vera Rubin —
+              HBM4. Производят её SK hynix, Samsung и Micron.
+            </p>
+          </div>
+          <div class="infra-component reveal">
+            <span class="infra-component-mark">NVLink</span>
+            <h4>Интерконнект</h4>
+            <p>
+              Чтобы десятки ускорителей работали как один, их соединяют сверхбыстрыми линками.
+              NVLink 6 в Vera Rubin NVL72 связывает 72 GPU и 36 процессоров Vera в единый домен;
+              между стойками и кампусами работают InfiniBand и Ethernet.
+            </p>
+          </div>
+          <div class="infra-component reveal">
+            <span class="infra-component-mark">Fab</span>
+            <h4>Производство</h4>
+            <p>
+              Чипы печатают на литографических машинах ASML на фабриках TSMC и других
+              производителей. Это самые сложные производственные цепочки в мире: спрос на
+              передовые узлы превышает мощности, а новые заводы строят годами.
+            </p>
+          </div>
+          <div class="infra-component reveal">
+            <span class="infra-component-mark">2.5D</span>
+            <h4>Упаковка</h4>
+            <p>
+              Кристалл процессора и стопки HBM размещают на общей подложке вплотную друг к другу.
+              Такая 2.5D- и 3D-упаковка сокращает задержки и энергозатраты на передачу данных,
+              но требует уникального оборудования и снижает выход годных изделий.
+            </p>
+          </div>
+        </div>
+
+        <h2 class="subheading reveal" id="server-i-stoyka">Сервер и стойка</h2>
+        <p class="ai-subhead-desc reveal">
+          Ускоритель сам по себе бесполезен: ему нужны процессор, память, питание, сеть
+          и корпус, который всё это охладит и удержит в стойке.
+        </p>
+
+        <div class="infra-split">
+          <div class="infra-copy reveal">
+            <h4>Из чего собран ИИ-сервер</h4>
+            <p class="infra-copy-lead">
+              Типичный ИИ-сервер — это платформа на 4–8 ускорителей (например, NVIDIA HGX или DGX)
+              с двумя процессорами, десятками модулей DDR5, быстрыми NVMe-накопителями
+              и несколькими сетевыми картами.
+            </p>
+            <p>
+              Ускорители в сервере объединены быстрым интерконнектом и делят общий бюджет питания
+              и охлаждения. Серверы ставят в стойки высотой 42U, но флагманские решения ломают
+              привычные рамки: NVIDIA GB300 NVL72 — это уже целая стойка, в которой 72 GPU
+              и 36 процессоров Grace работают как один узел и потребляют около 140 кВт.
+              Следующее поколение, Vera Rubin NVL72, оценивают в 156–227 кВт на стойку.
+            </p>
+            <p>
+              Чем плотнее стойка, тем выше требования к полу, кабелям, электрике и охлаждению.
+              Поэтому новые ИИ-залы проектируют сразу под жидкостное охлаждение и высокую
+              мощность на стойку.
+            </p>
+          </div>
+          <figure class="infra-figure reveal">
+            <img src="img/infra/server-racks.jpg" alt="Серверные стойки с цветной подсветкой в дата-центре NOIRLab" loading="lazy">
+            <figcaption>
+              Серверные стойки в штаб-квартире NOIRLab (США): за стеклянными дверцами — обычные
+              вычислительные узлы и системы хранения. В ИИ-залах стойки выглядят похоже, но несут
+              в разы больше ускорителей и тепла. Фото: Wikimedia Commons, NOIRLab/NSF/AURA/T. Slovinský, CC BY 4.0
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="infra-specs reveal">
+          <div class="infra-spec">
+            <b>4–8</b>
+            <span>ускорителей в типичном ИИ-сервере; бывают и более плотные конфигурации</span>
+          </div>
+          <div class="infra-spec">
+            <b>42U</b>
+            <span>высота стандартной серверной стойки; NVL72 — 72 GPU и 36 CPU в одной стойке</span>
+          </div>
+          <div class="infra-spec">
+            <b>40–130+ кВт</b>
+            <span>потребление современной ИИ-стойки — в разы больше офисной</span>
+          </div>
+          <div class="infra-spec">
+            <b>800G</b>
+            <span>скорость оптических трансиверов, которыми соединяют стойки в современных ЦОД</span>
+          </div>
+        </div>
+
+        <h2 class="subheading reveal" id="set-kak-tysyachi-chipov-rabotayut-vmeste">Сеть: как тысячи чипов работают вместе</h2>
+        <p class="ai-subhead-desc reveal">
+          Обучить большую модель на одном сервере невозможно: ускорители должны постоянно
+          обмениваться данными, и сеть становится частью вычислительной системы.
+        </p>
+
+        <div class="infra-split">
+          <figure class="infra-figure infra-figure-32 reveal">
+            <img src="img/infra/network-fiber.jpg" alt="Оптическая патч-панель с множеством синих коннекторов и коммутатор в серверной стойке" loading="lazy">
+            <figcaption>
+              Оптическая патч-панель: сотни волокон соединяют серверы, стойки и здания.
+              В ИИ-кластерах пропускная способность сети и задержки важны не меньше мощности
+              самих чипов. Фото: Wikimedia Commons, Robert.Harker, CC BY-SA 3.0
+            </figcaption>
+          </figure>
+          <div class="infra-copy reveal">
+            <h4>Отдельная фабрика для каждого кластера</h4>
+            <p class="infra-copy-lead">
+              Внутри стойки и между стойками данные идут по выделенным каналам: NVLink у NVIDIA,
+              Infinity Fabric у AMD, а между тысячами серверов — по InfiniBand или
+              высокоскоростному Ethernet.
+            </p>
+            <p>
+              Кластер строят как единую фабрику: топология «лист—спина», сотни коммутаторов,
+              оптика 400G и 800G, отдельные сети для вычислений, хранения и управления.
+              Если один ускоритель ждёт данные дольше остальных, простаивает вся группа.
+            </p>
+            <p>
+              Поэтому крупные игроки проектируют сеть и чипы вместе: NVIDIA продаёт готовые
+              стойки NVL72 с коммутаторами и ПО, Google соединяет TPU собственными оптическими
+              коммутаторами, а Amazon строит UltraServer и собственную сеть под Trainium.
+            </p>
+          </div>
+        </div>
+
+        <h2 class="subheading reveal" id="ohlazhdenie-i-energiya">Охлаждение и энергия</h2>
+        <p class="ai-subhead-desc reveal">
+          Почти вся электроэнергия, которую потребляет дата-центр, в итоге превращается в тепло.
+          Отвести его — такая же инженерная задача, как и подвести питание.
+        </p>
+
+        <div class="infra-hardware">
+          <article class="infra-hw reveal">
+            <div class="infra-hw-media">
+              <img src="img/infra/data-center-aisle.jpg" alt="Холодный коридор дата-центра: ряды белых стоек с перфорированным полом" loading="lazy">
+              <span class="infra-hw-badge">Воздух</span>
+            </div>
+            <div class="infra-hw-body">
+              <h4>Воздух и холодные коридоры</h4>
+              <p class="infra-hw-sub">CRAC · CRAH · коридоры</p>
+              <p>
+                Классическая схема: стойки ставят рядами, с одной стороны холодный коридор
+                с кондиционерами, с другой — горячий. Тепло выносят на крышу чиллеры и градирни.
+                Схема простая и надёжная, но при плотности выше 20–30 кВт на стойку воздуха
+                уже не хватает.
+              </p>
+              <ul class="infra-utility-list">
+                <li>Холодный и горячий коридоры</li>
+                <li>Кондиционеры CRAC / CRAH</li>
+                <li>Чиллеры и градирни на крыше</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="infra-hw reveal">
+            <div class="infra-hw-media">
+              <img src="img/infra/immersion-cooling.jpg" alt="Открытая иммерсионная ванна с серверным оборудованием и жёлтыми шлангами системы охлаждения" loading="lazy">
+              <span class="infra-hw-badge">Жидкость</span>
+            </div>
+            <div class="infra-hw-body">
+              <h4>Жидкостное и иммерсионное</h4>
+              <p class="infra-hw-sub">Direct-to-chip · иммерсия</p>
+              <p>
+                В direct-to-chip теплоноситель подают прямо к пластинам ускорителей, а в
+                иммерсионных системах серверы целиком погружают в диэлектрическую жидкость.
+                Жидкость в сотни раз лучше воздуха переносит тепло, поэтому именно она открывает
+                дорогу стойкам на 100+ кВт.
+              </p>
+              <ul class="infra-utility-list">
+                <li>Direct-to-chip — трубки к чипам</li>
+                <li>Иммерсия — сервер в ванне с диэлектриком</li>
+                <li>Теплообменники и сухие охладители</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="infra-hw reveal">
+            <div class="infra-hw-media">
+              <img src="img/infra/power-substation.jpg" alt="Электрическая подстанция с трансформаторами и высоковольтными линиями" loading="lazy">
+              <span class="infra-hw-badge">Энергия</span>
+            </div>
+            <div class="infra-hw-body">
+              <h4>Подстанции и резерв</h4>
+              <p class="infra-hw-sub">ЛЭП · ИБП · генераторы</p>
+              <p>
+                Кампус на 1 ГВт сопоставим по потреблению с крупным городом. К площадке тянут
+                линии электропередачи, строят подстанции, ИБП и батареи, а на случай сбоев —
+                дизельные или газовые генераторы. Всё чаще энергию генерируют прямо на площадке,
+                чтобы не ждать подключения к сети годами.
+              </p>
+              <ul class="infra-utility-list">
+                <li>Подстанция и линии электропередачи</li>
+                <li>ИБП и батарейные накопители</li>
+                <li>Дизельные и газовые генераторы</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="ency-note infra-callout reveal">
+          <h3>Электричество — главный ограничитель ИИ</h3>
+          <p>
+            По оценке Epoch AI, каждый гигаватт ИТ-мощности обходится примерно в 38 миллиардов
+            долларов, а строительство кампуса занимает около двух лет — если энергия уже есть.
+            Подключение к электросети в США может растянуться на годы, поэтому компании
+            заказывают газовые электростанции на площадке, вкладываются в накопители энергии
+            и присматриваются к малым модульным реакторам. Именно доступ к энергии, а не только
+            наличие чипов, всё чаще определяет, где и когда появится очередной ИИ-кампус.
+          </p>
+        </div>
+
+        <h2 class="subheading reveal" id="kto-stroit-infrastrukturu-ii">Кто строит инфраструктуру ИИ</h2>
+        <p class="ai-subhead-desc reveal">
+          Инфраструктура ИИ — это несколько отдельных рынков, каждый со своими лидерами:
+          от литографии и памяти до серверов, охлаждения и облаков.
+        </p>
+
+        <div class="infra-players">
+          <article class="infra-player reveal">
+            <span class="infra-player-mark">01</span>
+            <h4>Чипы и ускорители</h4>
+            <p>
+              NVIDIA и AMD делают универсальные GPU, Google — TPU, Amazon — Trainium и Inferentia,
+              Microsoft — MAIA, Meta — MTIA, Intel — Gaudi. Собственные ASIC заказывают у Broadcom
+              и Marvell, а нишу нестандартных архитектур занимают Cerebras и Groq.
+            </p>
+            <div class="ai-models">
+              <span class="ai-model">NVIDIA</span>
+              <span class="ai-model">AMD</span>
+              <span class="ai-model">Google</span>
+              <span class="ai-model">Amazon</span>
+              <span class="ai-model">Broadcom</span>
+            </div>
+          </article>
+
+          <article class="infra-player reveal">
+            <span class="infra-player-mark">02</span>
+            <h4>Фабрики и память</h4>
+            <p>
+              Производство чипов держится на TSMC и ASML: без литографических машин ASML
+              и передовых узлов TSMC не появится ни один ускоритель. Память HBM поставляют
+              SK hynix, Samsung и Micron, оборудование для фабрик — Applied Materials
+              и другие производители.
+            </p>
+            <div class="ai-models">
+              <span class="ai-model">TSMC</span>
+              <span class="ai-model">ASML</span>
+              <span class="ai-model">SK hynix</span>
+              <span class="ai-model">Samsung</span>
+              <span class="ai-model">Micron</span>
+            </div>
+          </article>
+
+          <article class="infra-player reveal">
+            <span class="infra-player-mark">03</span>
+            <h4>Серверы, охлаждение, питание</h4>
+            <p>
+              Dell, HPE, Supermicro и Lenovo собирают серверы и стойки, а Vertiv, Schneider
+              Electric, Eaton и Siemens отвечают за охлаждение, распределение питания и ИБП.
+              Без них даже самые быстрые чипы не превратятся в работающий дата-центр.
+            </p>
+            <div class="ai-models">
+              <span class="ai-model">Dell</span>
+              <span class="ai-model">HPE</span>
+              <span class="ai-model">Supermicro</span>
+              <span class="ai-model">Vertiv</span>
+              <span class="ai-model">Schneider Electric</span>
+            </div>
+          </article>
+
+          <article class="infra-player reveal">
+            <span class="infra-player-mark">04</span>
+            <h4>Дата-центры и облако</h4>
+            <p>
+              Microsoft, Google, Amazon, Meta, Oracle и SpaceXSI строят собственные кампусы;
+              CoreWeave, Nebius, Lambda и Crusoe продают вычисления в аренду; Equinix
+              и Digital Realty сдают стойки в колокейшн. Именно они превращают чипы
+              в доступный сервис.
+            </p>
+            <div class="ai-models">
+              <span class="ai-model">Microsoft</span>
+              <span class="ai-model">Google</span>
+              <span class="ai-model">Amazon</span>
+              <span class="ai-model">Meta</span>
+              <span class="ai-model">CoreWeave</span>
+              <span class="ai-model">Oracle</span>
+            </div>
+          </article>
+        </div>
+
+        <h2 class="subheading reveal" id="megaproekty-2026-goda">Мегапроекты 2026 года</h2>
+        <p class="ai-subhead-desc reveal">
+          Крупнейшие ИИ-кампусы мира по ИТ-мощности — по оценкам Epoch AI на декабрь 2026 года.
+          В подборке три действующих лидера и три самых амбициозных проекта; следом идут
+          Meta Prometheus в Огайо (~0,68 ГВт) и Microsoft Fairwater в Атланте (~0,64 ГВт).
+        </p>
+
+        <div class="infra-mega">
+          <article class="infra-mega-card reveal">
+            <div class="infra-mega-top">
+              <span class="infra-mega-rank">Работает · №1</span>
+              <span class="infra-mega-power">~1,25 ГВт</span>
+            </div>
+            <h4>Colossus 2</h4>
+            <p class="infra-mega-meta">SpaceXSI · Мемфис, Теннесси</p>
+            <p>
+              Крупнейший действующий ИИ-кампус мира. SpaceXSI наращивала его рекордными темпами,
+              а рядом построила собственные газовые турбины, чтобы питать ускорители без ожидания
+              общей сети.
+            </p>
+          </article>
+
+          <article class="infra-mega-card reveal">
+            <div class="infra-mega-top">
+              <span class="infra-mega-rank">Работает · №2</span>
+              <span class="infra-mega-power">~1,04 ГВт</span>
+            </div>
+            <h4>Anthropic — Amazon</h4>
+            <p class="infra-mega-meta">Anthropic и AWS · Нью-Карлайл, Индиана</p>
+            <p>
+              Кампус проекта Rainier: облако AWS с сотнями тысяч чипов Trainium под нагрузки
+              Anthropic. Компания обучает и обслуживает модели Claude на собственной смеси
+              GPU, TPU и Trainium.
+            </p>
+          </article>
+
+          <article class="infra-mega-card reveal">
+            <div class="infra-mega-top">
+              <span class="infra-mega-rank">Работает · №3</span>
+              <span class="infra-mega-power">~0,82 ГВт</span>
+            </div>
+            <h4>Stargate Abilene</h4>
+            <p class="infra-mega-meta">OpenAI и Oracle · Техас</p>
+            <p>
+              Первая и самая известная площадка проекта Stargate. Строительство шло ускоренными
+              темпами, а мощность наращивалась поэтапно — от первых залов до сотен тысяч
+              ускорителей.
+            </p>
+          </article>
+
+          <article class="infra-mega-card reveal">
+            <div class="infra-mega-top">
+              <span class="infra-mega-rank">План · 2028–2030</span>
+              <span class="infra-mega-power">~2,3 ГВт</span>
+            </div>
+            <h4>Fairwater Wisconsin</h4>
+            <p class="infra-mega-meta">Microsoft · Висконсин</p>
+            <p>
+              Самый мощный из объявленных кампусов: около 2,26–2,35 ГВт ИТ-мощности к концу
+              десятилетия. Ставка на жидкостное охлаждение и закрытые «петли» для экономии воды
+              и энергии.
+            </p>
+          </article>
+
+          <article class="infra-mega-card reveal">
+            <div class="infra-mega-top">
+              <span class="infra-mega-rank">План · 2029</span>
+              <span class="infra-mega-power">~2,06 ГВт</span>
+            </div>
+            <h4>Meta Hyperion</h4>
+            <p class="infra-mega-meta">Meta · Луизиана</p>
+            <p>
+              Гигантский кампус в Ричленд-Пэриш, который Meta строит вместе с партнёрами
+              по энергетике. Рассчитан на гигаватты ИТ-нагрузки и должен стать одной из
+              крупнейших стройплощадок в истории отрасли.
+            </p>
+          </article>
+
+          <article class="infra-mega-card reveal">
+            <div class="infra-mega-top">
+              <span class="infra-mega-rank">План · 2028</span>
+              <span class="infra-mega-power">~1,75 ГВт</span>
+            </div>
+            <h4>Stargate New Mexico</h4>
+            <p class="infra-mega-meta">OpenAI и Oracle · Нью-Мексико</p>
+            <p>
+              Следующая крупная площадка Stargate в пустыне Нью-Мексико. Ориентирована на самую
+              передовую начинку — включая стойки на GPU нового поколения и жидкостное охлаждение
+              с первого дня.
+            </p>
+          </article>
+        </div>
+
+        <div class="ency-note infra-closing reveal">
+          <h3>Главное</h3>
+          <p>
+            ИИ — это в первую очередь промышленность: гигаватты электроэнергии, миллионы
+            ускорителей, тысячи тонн меди и бетона и годы строительства. Мощность моделей растёт
+            не только благодаря новым алгоритмам, но и потому, что рядом с дата-центрами появляются
+            подстанции, градирни и оптоволоконные магистрали. Понимание этой «физики» помогает
+            трезво оценивать новости об ИИ: за каждой красивой демонстрацией стоит огромная
+            инженерная машина, которая потребляет энергию, деньги и время.
+          </p>
+        </div>
+
+        <p class="infra-credit reveal">
+          Данные о кампусах, чипах и мощностях — на декабрь 2026 года; индустрия меняется очень
+          быстро, и цифры стоит перепроверять. Оценки мощности и стоимости — Epoch AI, данные
+          о чипах — NVIDIA, Google, Amazon и AMD. Фотографии — Wikimedia Commons: BalticServers.com
+          (CC BY-SA 3.0), Tony Webster (CC BY 2.0), 极客湾Geekerwan (CC BY 3.0), авторы TPU v4
+          (Google, CC BY 4.0), OLCF at ORNL (CC BY 2.0), NOIRLab/NSF/AURA/T. Slovinský
+          (CC BY 4.0), Robert.Harker (CC BY-SA 3.0), Rolf Brink (CC BY-SA 4.0),
+          Novoklimov (CC BY 4.0), PiDatacenters (CC BY-SA 4.0). Названия компаний и продуктов —
+          товарные знаки их владельцев.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="siteFooter"></footer>
+
+  <script src="js/site.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -2,39 +2,23 @@
 const burger = document.getElementById('burger');
 const navList = document.getElementById('navList');
 
-burger.addEventListener('click', () => {
-  burger.classList.toggle('active');
-  navList.classList.toggle('open');
-});
-
-navList.querySelectorAll('a').forEach((link) => {
-  link.addEventListener('click', () => {
-    burger.classList.remove('active');
-    navList.classList.remove('open');
+if (burger && navList) {
+  burger.addEventListener('click', () => {
+    const isOpen = burger.classList.toggle('active');
+    navList.classList.toggle('open', isOpen);
+    burger.setAttribute('aria-expanded', String(isOpen));
+    burger.setAttribute('aria-label', isOpen ? 'Закрыть меню' : 'Открыть меню');
   });
-});
 
-// ===== Подсветка активной вкладки при прокрутке =====
-const navLinks = navList.querySelectorAll('.nav-link');
-const sections = [...navLinks]
-  .map((link) => document.querySelector(link.getAttribute('href')))
-  .filter(Boolean);
-
-const sectionObserver = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((entry) => {
-      if (!entry.isIntersecting) return;
-      navLinks.forEach((link) => {
-        const isActive = link.getAttribute('href') === '#' + entry.target.id;
-        link.classList.toggle('active', isActive);
-      });
+  navList.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => {
+      burger.classList.remove('active');
+      burger.setAttribute('aria-expanded', 'false');
+      burger.setAttribute('aria-label', 'Открыть меню');
+      navList.classList.remove('open');
     });
-  },
-  // срабатывает, когда секция занимает центральную часть экрана
-  { rootMargin: '-45% 0px -50% 0px' }
-);
-
-sections.forEach((section) => sectionObserver.observe(section));
+  });
+}
 
 // ===== Анимация появления блоков при скролле =====
 const revealObserver = new IntersectionObserver(
@@ -53,7 +37,13 @@ document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el))
 
 // ===== Счётчики в главном экране =====
 const counters = document.querySelectorAll('.stat-number');
-const counterObserver = new IntersectionObserver(
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (reducedMotion) {
+  counters.forEach((el) => {
+    el.textContent = el.dataset.count;
+  });
+}
+const counterObserver = reducedMotion ? null : new IntersectionObserver(
   (entries) => {
     entries.forEach((entry) => {
       if (!entry.isIntersecting) return;
@@ -75,10 +65,13 @@ const counterObserver = new IntersectionObserver(
   { threshold: 0.5 }
 );
 
-counters.forEach((el) => counterObserver.observe(el));
+if (counterObserver) {
+  counters.forEach((el) => counterObserver.observe(el));
+}
 
 // ===== Фоновая сеть нейронов в hero =====
 const bgCanvas = document.getElementById('neuronCanvas');
+if (bgCanvas) {
 const bgCtx = bgCanvas.getContext('2d');
 let bgNodes = [];
 
@@ -138,9 +131,11 @@ function drawBgNetwork() {
 resizeBgCanvas();
 window.addEventListener('resize', resizeBgCanvas);
 drawBgNetwork();
+}
 
 // ===== Интерактивный нейрон: три слоя, импульс по клику =====
 const demoCanvas = document.getElementById('neuronDemo');
+if (demoCanvas) {
 const demoCtx = demoCanvas.getContext('2d');
 const hint = document.getElementById('neuronHint');
 
@@ -344,3 +339,4 @@ demoCanvas.addEventListener('click', (event) => {
 });
 
 drawNetworkStatic();
+}

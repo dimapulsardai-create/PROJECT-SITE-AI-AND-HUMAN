@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Энциклопедия искусственного интеллекта: направления исследований, обучение с учителем, без учителя и с подкреплением, история термина и ключевые цифры.">
+  <title>Энциклопедия ИИ — НейроСвязь</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="encyclopedia">
+
+  <header class="header" id="siteHeader"></header>
+
+  <main id="content">
+<section class="section section-alt" id="encyclopedia">
+      <div class="container">
+        <p class="section-tag reveal">09 — Энциклопедия</p>
+        <h1 class="section-title reveal">Энциклопедия ИИ</h1>
+        <p class="section-desc reveal">
+          Что такое искусственный интеллект с точки зрения науки? Коротко —
+          главное из энциклопедических источников, своими словами.
+        </p>
+
+        <!-- Определение -->
+        <div class="ency-def reveal">
+          <p class="ency-def-term">Искусственный интеллект (ИИ, artificial intelligence, AI)</p>
+          <p class="ency-def-text">
+            Научно-технологическая область, занимающаяся изучением и созданием
+            интеллектуальных сущностей, способных вычислять, как действовать
+            эффективно и безопасно в самых разнообразных — в том числе незнакомых —
+            ситуациях. Это направление компьютерных наук, которое разрабатывает
+            методы и программное обеспечение, позволяющие машинам воспринимать
+            окружающую среду и использовать обучение для достижения целей.
+          </p>
+        </div>
+
+        <!-- Важное уточнение -->
+        <div class="ency-note reveal">
+          <h3>ИИ — это не только чат-боты</h3>
+          <p>
+            Не стоит путать понятия «ИИ» и «большая языковая модель» (LLM).
+            ИИ — это вся область компьютерных наук, охватывающая широкий круг
+            интеллектуальных задач. А большая языковая модель — лишь один из
+            инструментов, самый популярный в середине 2020-х. Даже развившись до
+            мультимодальных систем с поддержкой изображений, видео и аудио, она
+            остаётся специализированным вероятностным алгоритмом
+            предсказания последовательностей — а не универсальным интеллектом.
+          </p>
+        </div>
+
+        <!-- Направления исследований -->
+        <h2 class="subheading reveal" id="napravleniya-issledovaniy">Направления исследований</h2>
+        <div class="cards-grid">
+          <article class="card reveal">
+            <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
+            <h3>Рассуждение</h3>
+            <p>Логические выводы, формальная логика, представление знаний о мире и построение планов действий.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg></div>
+            <h3>Обработка языка</h3>
+            <p>Понимание естественной речи: голосовые помощники, переводчики, анализ текстов.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div>
+            <h3>Восприятие</h3>
+            <p>Распознавание образов и речи — то, что позволяет камерам и ассистентам «видеть» мир.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="9" cy="16" r="1"/><circle cx="15" cy="16" r="1"/><path d="M12 11V8"/><circle cx="12" cy="5" r="3"/></svg></div>
+            <h3>Робототехника</h3>
+            <p>Поддержка физических роботов: автономные машины, манипуляторы, навигация в пространстве.</p>
+          </article>
+        </div>
+
+        <!-- Сильный и слабый ИИ -->
+        <div class="ency-types reveal">
+          <div class="ency-type">
+            <span class="ency-type-label">Узкий (слабый) ИИ</span>
+            <h3>Решает конкретные задачи</h3>
+            <p>
+              Всё, что работает сегодня: распознавание лиц, шахматы, Go (AlphaGo),
+              перевод, рекомендательные системы. Сильнее человека в одной области,
+              но не переносит навыки на другие.
+            </p>
+          </div>
+          <div class="ency-type">
+            <span class="ency-type-label ency-type-label-future">Общий (сильный) ИИ</span>
+            <h3>Уровень человека — во всём</h3>
+            <p>
+              Долгосрочная цель области: система, способная выполнять любую
+              задачу, которую может человек, по крайней мере на равном уровне.
+              Пока не создан ни одной такой системой.
+            </p>
+          </div>
+        </div>
+
+        <!-- Виды обучения -->
+        <h2 class="subheading reveal" id="kak-mashiny-uchatsya-tri-podhoda">Как машины учатся: три подхода</h2>
+        <div class="cards-grid">
+          <article class="card reveal">
+            <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+            <h3>Обучение с учителем</h3>
+            <p>
+              Модели показывают примеры с правильными ответами: «это кошка»,
+              «это собака». Учишься предсказывать ответ по подсказкам.
+              Так работают почтовые фильтры и распознавание образов.
+            </p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+            <h3>Обучение без учителя</h3>
+            <p>
+              Ответов нет — нужно найти структуру самостоятельно. Модель сама
+              группирует похожие данные: делит клиентов на сегменты,
+              находит темы в массиве текстов.
+            </p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+            <h3>Обучение с подкреплением</h3>
+            <p>
+              Модель действует в среде и получает награды или штрафы.
+              Так играли в шахматы и го компьютеры, так учатся навигаторы
+              и роботы: пробуй, ошибайся, получай очки.
+            </p>
+          </article>
+        </div>
+
+        <!-- История и «зимы» ИИ -->
+        <h2 class="subheading reveal" id="otkuda-vzyalsya-termin">Откуда взялся термин</h2>
+        <div class="ency-story reveal">
+          <p>
+            Первым масштабные исследования машинного интеллекта провёл
+            <strong>Алан Тьюринг</strong>. Сам термин «искусственный интеллект»
+            закрепился в <strong>1956 году</strong> на Дартмутском семинаре,
+            организованном Джоном Маккарти, Марвином Мински, Натаниэлем Рочестером
+            и Клодом Шенноном.
+          </p>
+          <p>
+            Область пережила несколько циклов оптимизма, за которыми следовали
+            периоды разочарования и потери финансирования — их называют
+            <strong>«зимами искусственного интеллекта»</strong>. Интерес резко
+            возрос после 2012 года, когда глубокое обучение превзошло прежние
+            методы, и ещё больше — после 2017-го, когда появилась архитектура
+            трансформера. В 2020-х начался настоящий бум ИИ.
+          </p>
+          <p>
+            Искусственный интеллект опирается не только на информатику: он
+            заимствует методы из статистики, психологии, лингвистики, философии
+            и нейронауки. А этические вопросы, влияние на экологию и потенциальные
+            риски стимулируют активное обсуждение регулирования ИИ.
+          </p>
+        </div>
+
+        <!-- Что стоит знать -->
+        <div class="ency-facts reveal">
+          <h3>Цифры и имена</h3>
+          <div class="ency-facts-grid">
+            <div class="ency-fact">
+              <span class="ency-fact-num">1956</span>
+              <span class="ency-fact-text">год рождения термина на Дартмутском семинаре</span>
+            </div>
+            <div class="ency-fact">
+              <span class="ency-fact-num">1950</span>
+              <span class="ency-fact-text">статья Тьюринга «Может ли машина мыслить?»</span>
+            </div>
+            <div class="ency-fact">
+              <span class="ency-fact-num">2</span>
+              <span class="ency-fact-text">«зимы ИИ» — паузы из-за нехватки финансирования</span>
+            </div>
+            <div class="ency-fact">
+              <span class="ency-fact-num">2017</span>
+              <span class="ency-fact-text">архитектура трансформера — основа современных моделей</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="section-note reveal">
+          Любопытный факт: как только технология становится достаточно полезной
+          и распространённой, её перестают называть искусственным интеллектом.
+          Поисковики, рекомендации в лентах, автозамена слов — всё это ИИ,
+          просто мы уже не замечаем его как «искусственный».
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="siteFooter"></footer>
+
+  <script src="js/site.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

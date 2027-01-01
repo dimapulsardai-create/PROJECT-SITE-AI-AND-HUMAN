@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Как работают современные ИИ: токенизация, эмбеддинги, механизм внимания, предобучение, настройка и инференс большой языковой модели.">
+  <title>Как работают современные ИИ — НейроСвязь</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="how-ai">
+
+  <header class="header" id="siteHeader"></header>
+
+  <main id="content">
+<section class="section" id="how-ai">
+      <div class="container">
+        <p class="section-tag reveal">04 — Механика</p>
+        <h1 class="section-title reveal">Как работают современные ИИ</h1>
+        <p class="section-desc reveal">
+          За «разговором» с чат-ботом нет сознания и намерений. Есть очень
+          большой файл с числами и последовательность арифметики над ними.
+          Вот эта последовательность — шаг за шагом.
+        </p>
+
+        <!-- Конвейер обработки -->
+        <div class="pipeline reveal">
+          <div class="pipeline-step">
+            <span class="pipeline-num">1</span>
+            <h3>Токенизация</h3>
+            <p>
+              Текст режется на части — токены. «Нейропластичность» может
+              распасться на «Ней», «ро», «пла», «стич», «ность». Каждому
+              токена соответствует его номер в словаре.
+            </p>
+          </div>
+          <div class="pipeline-arrow" aria-hidden="true">→</div>
+          <div class="pipeline-step">
+            <span class="pipeline-num">2</span>
+            <h3>Превращение в числа</h3>
+            <p>
+              Каждый токен становится массивом из тысяч чисел — эмбеддингом.
+              Смысл слова выражается его положением в этом числовом пространстве.
+            </p>
+          </div>
+          <div class="pipeline-arrow" aria-hidden="true">→</div>
+          <div class="pipeline-step">
+            <span class="pipeline-num">3</span>
+            <h3>Внимание (Attention)</h3>
+            <p>
+              Модель смотрит на все токены сразу и решает, какие из них важны
+              для понимания текущего. Например, встретив местоимение «она»,
+              модель понимает, к какому существительному оно относится.
+            </p>
+          </div>
+          <div class="pipeline-arrow" aria-hidden="true">→</div>
+          <div class="pipeline-step">
+            <span class="pipeline-num">4</span>
+            <h3>Предсказание</h3>
+            <p>
+              На выходе — вероятности всех возможных следующих токенов.
+              После фразы «Brain — это очень сложный…» модель может дать
+              «орган» 40%, «механизм» 15% и так далее.
+            </p>
+          </div>
+        </div>
+
+        <!-- Развернутое объяснение внимания -->
+        <div class="explain reveal">
+          <div class="explain-text">
+            <h3>Механизм внимания — главное открытие</h3>
+            <p>
+              До 2017 года сети читали текст по порядку, как человек по строчке.
+              Это создавало проблему: на другом конце длинного предложения модель
+              «забывала», о чём речь.
+            </p>
+            <p>
+              Архитектура <strong>Transformer</strong> решила это иначе. Каждый токен
+              одновременно «опрашивает» все остальные и подтягивает из них только
+              то, что нужно здесь и сейчас. Так модель удерживает связь между
+              началом и концом длинного текста.
+            </p>
+            <p>
+              Именно на Transformer построены ChatGPT, Claude, Gemini и остальные
+              современные ассистенты. Разница между ними — в объёме данных и
+              количестве параметров, а не в принципе работы.
+            </p>
+          </div>
+          <div class="explain-visual" aria-hidden="true">
+            <div class="word-demo">
+              <p class="word-demo-label">Контекст</p>
+              <p class="word-demo-sentence">
+                <span class="token token-dim">Девочка</span>
+                <span class="token token-dim">быстро</span>
+                <span class="token token-dim">решала</span>
+                <span class="token token-dim">задачу</span>
+                <span class="token token-dim">и</span>
+                <span class="token token-active">она</span>
+                <span class="token token-dim">справилась</span>
+                <span class="token token-dim">за</span>
+                <span class="token token-dim">минуту</span>
+              </p>
+              <p class="word-demo-note">
+                Токен «она» подсвечен — механизм внимания связал его
+                со словом «Девочка», хотя между ними четыре слова.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <figure class="site-figure reveal">
+          <img src="img/nn-example.png" alt="Простая модель нейросети: входные нейроны, скрытый слой и выход" loading="lazy">
+          <figcaption>Простая нейросеть: слева входные нейроны, в центре скрытый слой, справа выход. Каждый сигнал умножается на свой вес. Изображение: Wikimedia Commons</figcaption>
+        </figure>
+
+        <!-- Три этапа жизни модели -->
+        <h2 class="subheading reveal" id="tri-etapa-zhizni-bolshoy-modeli">Три этапа жизни большой модели</h2>
+        <div class="cards-grid">
+          <article class="card reveal">
+            <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+            <h3>1. Предобучение</h3>
+            <p>
+              Модель читает огромный массив текстов и учится одно: угадывать
+              следующий токен. Так в весах накапливаются знания о языке,
+              фактах и логике. Занимает недели на сотнях процессоров.
+            </p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/><path d="M22 10v6"/></svg></div>
+            <h3>2. Настройка</h3>
+            <p>
+              Люди разбирают примеры хороших ответов. Модель учится не просто
+              продолжать текст, а отвечать на вопрос и следовать инструкции.
+            </p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+            <h3>3. Инференс</h3>
+            <p>
+              Момент разговора с тобой. Модель уже «заморожена» — веса не
+              меняются. Она один раз вычисляет вероятности и выбирает токен.
+              Затем повторяет всё для следующего.
+            </p>
+          </article>
+        </div>
+
+        <!-- Что ИИ умеет и чего не умеет -->
+        <div class="limits reveal">
+          <div class="limits-col limits-can">
+            <h3>Что модель делает хорошо</h3>
+            <ul>
+              <li>Работает с текстом: перевод, сокращение, переписывание</li>
+              <li>Находит связь между разрозненными фактами</li>
+              <li>Пишет и объясняет код</li>
+              <li>Отвечает мгновенно на любом языке</li>
+            </ul>
+          </div>
+          <div class="limits-col limits-cant">
+            <h3>Где она ошибается</h3>
+            <ul>
+              <li>Придумывает факты уверенным тоном — «галлюцинации»</li>
+              <li>Считает устно и путается в цифрах</li>
+              <li>Не знает того, чего нет в её данных</li>
+              <li>Не помнит прошлый разговор, если его не подсунуть</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="section-note reveal">
+          Вывод: современный ИИ — не маленький человек в компьютере. Это
+          инструмент, который выучил, как люди пишут, и очень убедительно
+          продолжает начало. Полезно, но требует проверки фактов.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="siteFooter"></footer>
+
+  <script src="js/site.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
