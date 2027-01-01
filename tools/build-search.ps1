@@ -10,25 +10,34 @@ if (-not $repo) { $repo = (Get-Location).Path }
 $files = @(
   'brain.html',
   'learning.html',
+  'language.html',
+  'vision.html',
+  'brain-encyclopedia.html',
   'ai.html',
   'how-ai.html',
+  'creativity.html',
+  'science.html',
+  'ai-life.html',
+  'encyclopedia.html',
   'compare.html',
   'facts.html',
-  'ai-life.html',
-  'brain-encyclopedia.html',
-  'encyclopedia.html',
   'neurotech.html',
   'timeline.html',
   'ai-industry.html',
-  'ai-infrastructure.html'
+  'ai-infrastructure.html',
+  'safety.html'
 )
 
 $groupByPage = @{
   'brain.html' = 'Brain человека'
   'learning.html' = 'Brain человека'
+  'language.html' = 'Brain человека'
+  'vision.html' = 'Brain человека'
   'brain-encyclopedia.html' = 'Brain человека'
   'ai.html' = 'Искусственный интеллект'
   'how-ai.html' = 'Искусственный интеллект'
+  'creativity.html' = 'Искусственный интеллект'
+  'science.html' = 'Искусственный интеллект'
   'ai-life.html' = 'Искусственный интеллект'
   'encyclopedia.html' = 'Искусственный интеллект'
   'compare.html' = 'Сравнение и факты'
@@ -37,6 +46,7 @@ $groupByPage = @{
   'timeline.html' = 'Технологии и будущее'
   'ai-industry.html' = 'Индустрия ИИ'
   'ai-infrastructure.html' = 'Индустрия ИИ'
+  'safety.html' = 'Индустрия ИИ'
 }
 
 function Get-PlainText([string]$html) {

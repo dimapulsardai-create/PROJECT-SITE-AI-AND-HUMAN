@@ -8,6 +8,8 @@ const SITE_GROUPS = [
     pages: [
       { key: 'brain', file: 'brain.html', title: 'Brain человека', short: 'Строение, клетки, синапсы' },
       { key: 'learning', file: 'learning.html', title: 'Как Brain учится', short: 'Пластичность, память, сон' },
+      { key: 'language', file: 'language.html', title: 'Язык и Brain', short: 'Брока, Вернике, афазии' },
+      { key: 'vision', file: 'vision.html', title: 'Зрение и восприятие', short: 'Сетчатка, кора, иллюзии' },
       { key: 'brain-encyclopedia', file: 'brain-encyclopedia.html', title: 'Энциклопедия разума', short: 'Сознание, тест Тьюринга' },
     ],
   },
@@ -18,6 +20,8 @@ const SITE_GROUPS = [
     pages: [
       { key: 'ai', file: 'ai.html', title: 'Что такое ИИ', short: 'Нейрон, слои, веса' },
       { key: 'how-ai', file: 'how-ai.html', title: 'Как работают ИИ', short: 'Токены, внимание, инференс' },
+      { key: 'creativity', file: 'creativity.html', title: 'ИИ и творчество', short: 'Диффузия, GAN, авторство' },
+      { key: 'science', file: 'science.html', title: 'ИИ в науке', short: 'Белки, AlphaFold, математика' },
       { key: 'ai-life', file: 'ai-life.html', title: 'ИИ вокруг нас', short: 'Смартфон, медицина, камеры' },
       { key: 'encyclopedia', file: 'encyclopedia.html', title: 'Энциклопедия ИИ', short: 'Определения и подходы' },
     ],
@@ -47,6 +51,7 @@ const SITE_GROUPS = [
     pages: [
       { key: 'ai-industry', file: 'ai-industry.html', title: 'Кто создаёт ИИ', short: 'Компании, модели, люди' },
       { key: 'ai-infrastructure', file: 'ai-infrastructure.html', title: 'Инфраструктура ИИ', short: 'Дата-центры, чипы, энергия' },
+      { key: 'safety', file: 'safety.html', title: 'Безопасность и этика ИИ', short: 'Риски, дипфейки, AI Act' },
     ],
   },
 ];

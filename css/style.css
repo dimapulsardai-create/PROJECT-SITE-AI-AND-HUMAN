@@ -3366,6 +3366,157 @@ a {
   color: var(--accent-2);
 }
 
+/* ===== Новые разделы: язык, зрение, творчество, безопасность, наука ===== */
+.article-text {
+  max-width: 860px;
+}
+
+.article-text p {
+  margin-bottom: 16px;
+  font-size: 0.96rem;
+  color: var(--text-dim);
+  line-height: 1.75;
+}
+
+.article-text p:last-child {
+  margin-bottom: 0;
+}
+
+.article-text strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.article-text em {
+  color: var(--accent-2);
+  font-style: italic;
+}
+
+.article-text a {
+  color: var(--accent-2);
+  border-bottom: 1px dashed rgba(34, 211, 238, 0.45);
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.article-text a:hover {
+  color: #fff;
+  border-bottom-color: var(--accent);
+}
+
+.article-text h4 {
+  margin: 26px 0 10px;
+  font-size: 1.06rem;
+  line-height: 1.35;
+  color: var(--text);
+}
+
+.article-text ul {
+  margin: 0 0 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.95rem;
+  color: var(--text-dim);
+  line-height: 1.7;
+}
+
+.article-text li::marker {
+  color: var(--accent-2);
+}
+
+.article-text + .cards-grid,
+.cards-grid + .article-text {
+  margin-top: 28px;
+}
+
+/* Широкая иллюстрация во всю колонку */
+.wide-figure {
+  margin: 0 0 28px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.wide-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.wide-figure figcaption {
+  padding: 14px 20px 16px;
+  border-top: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.015);
+  font-size: 0.8rem;
+  color: var(--text-dim);
+  line-height: 1.55;
+}
+
+/* Пара иллюстраций рядом */
+.figure-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: start;
+  margin-bottom: 28px;
+}
+
+.figure-pair .brain-figure,
+.figure-pair .wide-figure {
+  margin: 0;
+}
+
+/* Модификаторы кадра для .brain-figure */
+.figure-tall img {
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center 18%;
+}
+
+.figure-contain img {
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #fff;
+  padding: 12px;
+}
+
+.figure-square img {
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  background: #fff;
+  padding: 12px;
+}
+
+.brain-figure.figure-contain:hover img,
+.brain-figure.figure-square:hover img {
+  transform: none;
+}
+
+/* Иллюстрация в хронологии */
+.timeline-figure {
+  margin: 16px 0 0;
+  max-width: 230px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.timeline-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.timeline-figure figcaption {
+  padding: 10px 12px 12px;
+  border-top: 1px solid var(--border);
+  font-size: 0.76rem;
+  color: var(--text-dim);
+  line-height: 1.5;
+}
+
 /* ===== Адаптив ===== */
 @media (max-width: 860px) {
   .compare {
@@ -3960,5 +4111,32 @@ a {
 
   .search-result {
     padding: 18px;
+  }
+}
+
+/* ===== Адаптив: иллюстрации новых разделов ===== */
+@media (max-width: 860px) {
+  .figure-pair {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
+
+@media (max-width: 720px) {
+  .wide-figure figcaption,
+  .figure-pair figcaption {
+    padding: 12px 16px 14px;
+  }
+
+  .article-text p {
+    font-size: 0.93rem;
+  }
+
+  .brain-split .brain-figure {
+    max-width: 560px;
+  }
+
+  .timeline-figure {
+    max-width: 200px;
   }
 }
