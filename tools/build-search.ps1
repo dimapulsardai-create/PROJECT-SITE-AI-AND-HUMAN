@@ -14,10 +14,13 @@ $files = @(
   'vision.html',
   'memory.html',
   'emotions.html',
+  'sleep.html',
   'brain-encyclopedia.html',
   'ai.html',
   'how-ai.html',
   'creativity.html',
+  'music.html',
+  'games.html',
   'science.html',
   'ai-medicine.html',
   'ai-life.html',
@@ -40,10 +43,13 @@ $groupByPage = @{
   'vision.html' = 'Brain человека'
   'memory.html' = 'Brain человека'
   'emotions.html' = 'Brain человека'
+  'sleep.html' = 'Brain человека'
   'brain-encyclopedia.html' = 'Brain человека'
   'ai.html' = 'Искусственный интеллект'
   'how-ai.html' = 'Искусственный интеллект'
   'creativity.html' = 'Искусственный интеллект'
+  'music.html' = 'Искусственный интеллект'
+  'games.html' = 'Искусственный интеллект'
   'science.html' = 'Искусственный интеллект'
   'ai-medicine.html' = 'Искусственный интеллект'
   'ai-life.html' = 'Искусственный интеллект'

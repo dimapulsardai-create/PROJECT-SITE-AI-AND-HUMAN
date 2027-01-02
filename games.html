@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Игровой ИИ: от Deep Blue до AlphaGo, как шахматы и го стали полигоном для искусственного интеллекта, поиск против обучения и что игры дали реальным задачам.">
+  <title>Игровой ИИ: от Deep Blue до AlphaGo — НейроСвязь</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="games">
+
+  <header class="header" id="siteHeader"></header>
+
+  <main id="content">
+    <section class="section" id="games">
+      <div class="container">
+        <p class="section-tag reveal">25 — Игровой ИИ</p>
+        <h1 class="section-title reveal">Игровой ИИ: от Deep Blue до AlphaGo</h1>
+        <p class="section-desc reveal">
+          Игры — идеальный полигон для ИИ: понятные правила, бесконечные позиции
+          и четкая победа или поражение. Здесь машины научились думать быстрее
+          человека в шахматах, а потом — и играть в го, которое считали «человеческой
+          точкой» искусственного интеллекта.
+        </p>
+
+        <figure class="wide-figure reveal">
+          <img src="img/games/games-deep-blue-1997.gif" alt="Партия Deep Blue против Гарри Каспарова, 1997" loading="lazy">
+          <figcaption>Партия Deep Blue — Гарри Каспаров, 1997, шестая игра: первая победа
+          машины над действующим чемпионом мира в шахматах на полном матче.
+          Анимация: Morn, CC0, Wikimedia Commons</figcaption>
+        </figure>
+
+        <!-- Deep Blue -->
+        <h2 class="subheading reveal" id="deep-blue">Deep Blue: победа силой перебора</h2>
+        <div class="brain-split reveal">
+          <figure class="brain-figure figure-tall">
+            <img src="img/games/games-kasparov.jpg" alt="Портрет Гарри Каспарова" loading="lazy">
+            <figcaption>Гарри Каспаров — чемпион мира по шахматам, проигравший
+            Deep Blue в 1997 году. Фото: Elke Wetzig (Elya), CC BY-SA 3.0,
+            Wikimedia Commons</figcaption>
+          </figure>
+          <div class="brain-copy">
+            <h4>200 миллионов позиций в секунду</h4>
+            <p class="brain-copy-lead">
+              В 1997 году компьютер Deep Blue от IBM обыграл чемпиона мира
+              по шахматам Гарри Каспарова — событие, который назвал «переломом
+              в представлении о машинах» сам Каспаров.
+            </p>
+            <p>
+              Секрет Deep Blue был не в «понимании» шахмат, а в грубой силе:
+              специализированные шахматные движки, оценочные функции, написанные
+              гроссмейстерами, и перебор сотен миллионов позиций в секунду.
+              Машина не «думала» — она просчитывала.
+            </p>
+          </div>
+        </div>
+        <div class="figure-pair reveal">
+          <figure class="brain-figure">
+            <img src="img/games/games-deep-blue-machine.jpg" alt="Выставочный экземпляр Deep Blue" loading="lazy">
+            <figcaption>Deep Blue — вычислительная система из 480 процессоров,
+            работавшая на скорости, недоступной одиночному компьютеру того времени.
+            Фото: Erik Pitti, CC BY 2.0, Wikimedia Commons</figcaption>
+          </figure>
+          <figure class="brain-figure">
+            <img src="img/games/games-deep-blue-hardware.jpg" alt="Процессорная плата Deep Blue" loading="lazy">
+            <figcaption>Платформа RS/6000 SP, на которой работал Deep Blue:
+            параллельные вычислительные узлы соединяли в единую «шахматную» машину.
+            Фото: Christina Xu, CC BY 2.0, Wikimedia Commons</figcaption>
+          </figure>
+        </div>
+
+        <!-- Мепхисто -->
+        <h2 class="subheading reveal" id="ot-mephisto-do-modernnosti">От Mephisto до современных движков</h2>
+        <div class="brain-split reveal">
+          <figure class="brain-figure figure-tall">
+            <img src="img/games/games-mephisto.jpg" alt="Шахматный компьютер Mephisto Bistro" loading="lazy">
+            <figcaption>Mephisto — один из первых коммерческих шахматных компьютеров
+            (Ньюрнберг, 1980-е): внутри корпуса прятался живой шахматист.
+            Фото: Morn, CC BY-SA 4.0, Wikimedia Commons</figcaption>
+          </figure>
+          <div class="brain-copy">
+            <h4>Механический турок и эра движков</h4>
+            <p class="brain-copy-lead">
+              До компьютеров шахматные «человекоподобные» автоматы скрывали
+              внутри живого человека — так работал знаменитый турок Mephisto.
+            </p>
+            <p>
+              Современные шахматные движки (Stockfish, Leela Chess Zero) играют
+              на уровне гроссмейстеров и сильнее: они используют нейросети для
+              оценки позиций, но принцип тот же — поиск в дереве вариантов +
+              оценка. Человеческие партии при этом стали «учебником»: движки
+              анализируют их, а гроссмейстеры учатся у машин.
+            </p>
+          </div>
+        </div>
+
+        <!-- Го и AlphaGo -->
+        <h2 class="subheading reveal" id="go-i-alphago">Го: игра, которую считали «слишком сложной»</h2>
+        <div class="article-text reveal">
+          <p>
+            Го — древняя игра с 19×19 доской и числом позиций, превышающим
+            количество атомов во Вселенной. Долго считалось, что машинный
+            перебор здесь бессилен: слишком много вариантов, слишком тонкая
+            «интуиция». В 2016 году программа AlphaGo от DeepMind обыграла
+            корейского мастера Ли Седоля со счетом 4:1 — и это событие
+            назвали «цифровой золотой лихорадкой» для ИИ.
+          </p>
+          <p>
+            В отличие от Deep Blue, AlphaGo не просчитывала всё. Она училась:
+            сначала на 30 миллионах человеческих партий (сеть предсказывала
+            ходы мастеров), потом в игре против себя (обучение с подкреплением:
+            миллионы партий, где сеть улучшала оценку позиций и
+            выбор вариантов). Результат — не «просчет», а выработанная
+            «интуиция», иногда превосходящая человеческую.
+          </p>
+        </div>
+        <div class="figure-pair reveal">
+          <figure class="brain-figure">
+            <img src="img/games/games-deep-blue-1996.gif" alt="Партия Deep Blue против Каспарова, 1996" loading="lazy">
+            <figcaption>Первый матч Deep Blue — Каспаров, 1996: машина проиграла,
+            но к 1997 году её сила настолько выросла, что матч выиграла.
+            Анимация: Morn, CC0, Wikimedia Commons</figcaption>
+          </figure>
+          <figure class="brain-figure">
+            <img src="img/games/games-chess-rating.svg" alt="График роста шахматного рейтинга компьютеров и людей" loading="lazy">
+            <figcaption>Шахматный рейтинг сильнейших движков и людей: машины
+            обошли гроссмейстеров еще в 2000-х. График: OWID, CC BY 3.0,
+            Wikimedia Commons</figcaption>
+          </figure>
+        </div>
+
+        <!-- Что игры дали -->
+        <h2 class="subheading reveal" id="cto-dali-igry">Что игры дали реальному ИИ</h2>
+        <div class="article-text reveal">
+          <p>
+            Казалось бы, шахматы и го — развлечение богачей. Но технологии,
+            отточенные в играх, ушли далеко за доску. <strong>Поиск в дереве
+            вариантов и оценка позиций</strong> — основа алгоритмов, которые
+            планируют маршруты роботов, управляют серверными очередями и
+            рассчитывают логистику. <strong>Методы самообучения</strong> из
+            AlphaGo легли в основу моделей, которые оптимизируют охлаждение
+            дата-центров и управление энергосетями.
+          </p>
+          <p>
+            А еще игры стали «песочницей» для проверки идей: если алгоритм
+            не может обыграть мастера в го — значит, он еще не понимает
+            стратегическое мышление. Этот принцип «игры как теста» работает
+            и сегодня: новые модели ИИ проверяют на шахматных и го-задачах,
+            прежде чем пускать в реальный мир.
+          </p>
+        </div>
+
+        <div class="learning-compare reveal">
+          <h3>Два пути к игровому интеллекту</h3>
+          <div class="learning-compare-grid">
+            <div class="learning-compare-col">
+              <h4>Поиск + оценка (Deep Blue)</h4>
+              <p>Человек пишет правила и оценочную функцию, машина перебирает
+              позиции с огромной скоростью — надёжно, но без «понимания»</p>
+            </div>
+            <div class="learning-compare-col">
+              <h4>Обучение (AlphaGo)</h4>
+              <p>Сеть учится на человеческих партиях и в самоиграх, вырабатывая
+              «интуицию» — менее предсказуемо, но способно к решениям вне шаблонов</p>
+            </div>
+          </div>
+        </div>
+
+        <p class="section-note reveal">
+          Игры остались играми — но именно за доской машины научились тому,
+          чего не умели десятилетиями: не просто считать быстрее, а выбирать
+          ходы, которые выигрывают в долгосрочной перспективе.
+        </p>
+
+        <p class="brain-credit reveal">
+          Иллюстрации — Wikimedia Commons: Morn (CC0 / CC BY-SA 4.0),
+          Erik Pitti и Christina Xu (CC BY 2.0), Elke Wetzig (CC BY-SA 3.0),
+          OWID (CC BY 3.0).
+        </p>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="siteFooter"></footer>
+
+  <script src="js/site.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
