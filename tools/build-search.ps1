@@ -9,6 +9,7 @@ if (-not $repo) { $repo = (Get-Location).Path }
 
 $files = @(
   'brain.html',
+  'neurons.html',
   'learning.html',
   'language.html',
   'vision.html',
@@ -38,6 +39,7 @@ $files = @(
 
 $groupByPage = @{
   'brain.html' = 'Brain человека'
+  'neurons.html' = 'Brain человека'
   'learning.html' = 'Brain человека'
   'language.html' = 'Brain человека'
   'vision.html' = 'Brain человека'

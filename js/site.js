@@ -7,6 +7,7 @@ const SITE_GROUPS = [
     title: 'Brain человека',
     pages: [
       { key: 'brain', file: 'brain.html', title: 'Brain человека', short: 'Строение, клетки, синапсы' },
+      { key: 'neurons', file: 'neurons.html', title: 'Нейроны Brain', short: 'Строение, импульсы, синапсы' },
       { key: 'learning', file: 'learning.html', title: 'Как Brain учится', short: 'Пластичность, память, сон' },
       { key: 'language', file: 'language.html', title: 'Язык и Brain', short: 'Брока, Вернике, афазии' },
       { key: 'vision', file: 'vision.html', title: 'Зрение и восприятие', short: 'Сетчатка, кора, иллюзии' },
