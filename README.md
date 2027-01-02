@@ -1,6 +1,6 @@
 # НейроСвязь — Brain человека и Искусственный интеллект
 
-Статический сайт-энциклопедия на HTML, CSS и JavaScript: 18 разделов о Brain человека
+Статический сайт-энциклопедия на HTML, CSS и JavaScript: 23 раздела о Brain человека
 и искусственном интеллекте, клиентский поиск, тёмная тема, адаптивная вёрстка,
 интерактивная демонстрация нейросети на canvas.
 
@@ -14,16 +14,21 @@
 ├── learning.html           # 02 — Как Brain учится
 ├── language.html           # 14 — Язык и Brain
 ├── vision.html             # 15 — Зрение и восприятие
+├── memory.html             # 19 — Память
+├── emotions.html           # 20 — Эмоции
 ├── ai.html                 # 03 — Искусственный интеллект
 ├── how-ai.html             # 04 — Как работают современные ИИ
 ├── creativity.html         # 16 — ИИ и творчество
 ├── science.html            # 18 — ИИ в науке
+├── ai-medicine.html        # 21 — ИИ в медицине
 ├── compare.html            # 05 — Нейрон против нейросети
 ├── facts.html              # 06 — Удивительные факты
 ├── ai-life.html            # 07 — ИИ вокруг нас
 ├── brain-encyclopedia.html # 08 — Энциклопедия разума
 ├── encyclopedia.html       # 09 — Энциклопедия ИИ
 ├── neurotech.html          # 10 — Нейроинтерфейсы
+├── robots.html             # 22 — Роботы
+├── intelligence.html       # 23 — Что такое интеллект
 ├── timeline.html           # 11 — Хронология
 ├── ai-industry.html        # 12 — Кто создаёт ИИ
 ├── ai-infrastructure.html  # 13 — Инфраструктура ИИ
@@ -45,6 +50,11 @@
 │   ├── safety/             # саммиты, AI Act, дипфейки, состязательные примеры
 │   ├── science/            # белки, AlphaFold, Нобелевская премия 2024
 │   ├── learning/           # гиппокамп
+│   ├── memory/             # зоны мозга, модели памяти, LTP
+│   ├── emotions/           # миндалина, лимбическая система, дофамин
+│   ├── medicine/           # МРТ, трактография, рентген, хирургический робот
+│   ├── robots/             # ASIMO, Valkyrie, промышленные роботы
+│   ├── intelligence/       # Тьюринг, Бине, Хокинг, животные
 │   └── timeline/           # Deep Blue
 └── README.md
 ```
@@ -58,7 +68,7 @@
 powershell -NoProfile -ExecutionPolicy Bypass -File tools/build-search.ps1
 ```
 
-Скрипт читает заголовки `h1.section-title` и `h2.subheading[id]` на 18 страницах-разделах,
+Скрипт читает заголовки `h1.section-title` и `h2.subheading[id]` на 23 страницах-разделах,
 собирает текстовые блоки с якорями и записывает `search-index.js`. Поиск работает
 полностью в браузере, без сервера.
 

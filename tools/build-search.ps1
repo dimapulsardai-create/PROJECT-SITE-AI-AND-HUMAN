@@ -12,16 +12,21 @@ $files = @(
   'learning.html',
   'language.html',
   'vision.html',
+  'memory.html',
+  'emotions.html',
   'brain-encyclopedia.html',
   'ai.html',
   'how-ai.html',
   'creativity.html',
   'science.html',
+  'ai-medicine.html',
   'ai-life.html',
   'encyclopedia.html',
   'compare.html',
   'facts.html',
   'neurotech.html',
+  'robots.html',
+  'intelligence.html',
   'timeline.html',
   'ai-industry.html',
   'ai-infrastructure.html',
@@ -33,16 +38,21 @@ $groupByPage = @{
   'learning.html' = 'Brain человека'
   'language.html' = 'Brain человека'
   'vision.html' = 'Brain человека'
+  'memory.html' = 'Brain человека'
+  'emotions.html' = 'Brain человека'
   'brain-encyclopedia.html' = 'Brain человека'
   'ai.html' = 'Искусственный интеллект'
   'how-ai.html' = 'Искусственный интеллект'
   'creativity.html' = 'Искусственный интеллект'
   'science.html' = 'Искусственный интеллект'
+  'ai-medicine.html' = 'Искусственный интеллект'
   'ai-life.html' = 'Искусственный интеллект'
   'encyclopedia.html' = 'Искусственный интеллект'
   'compare.html' = 'Сравнение и факты'
   'facts.html' = 'Сравнение и факты'
   'neurotech.html' = 'Технологии и будущее'
+  'robots.html' = 'Технологии и будущее'
+  'intelligence.html' = 'Технологии и будущее'
   'timeline.html' = 'Технологии и будущее'
   'ai-industry.html' = 'Индустрия ИИ'
   'ai-infrastructure.html' = 'Индустрия ИИ'
